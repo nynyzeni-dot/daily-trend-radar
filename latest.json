@@ -1,1 +1,11 @@
-{"date": "2026-11-29", "count": 0, "items": []}
+{
+  "date": "2026-11-30",
+  "count": 4,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-11-30.html",
+  "items": [
+    {"title": "声・BGM・SE、dBの数値目安が判明", "why": "漫画リールの音量を、声-6dB・BGM-25dB前後(声なし時-15〜-18dB)・効果音-12〜-18dBの数値で合わせられる", "url": "https://library.libecity.com/articles/01KRSY27DG64WBT2FET4ZDT4S0"},
+    {"title": "画像編集プロンプト、3文構成がコツ", "why": "AIで写真を直す時、指示を「変える部分」「残す部分」「整える部分」の3文に分けると意図しない変化を防げる", "url": "https://pixverse.ai/ja/blog/gpt-image-2-review-and-prompt-guide"},
+    {"title": "動画編集11型、カット間隔を秒数で分類", "why": "漫画リールのコマの間に、図解や文字カードを8〜10秒に一度のペースで挟む組み方を試せる", "url": "https://www.opus.pro/blog/editing-aesthetics-dominating-short-form-2026"},
+    {"title": "Claude Code、音声入力の自動停止を延長", "why": "声でまとまった指示を話す時、考えながら長めに話しても前より録音が切れにくくなった", "url": "https://code.claude.com/docs/en/changelog#v2.1.332"}
+  ]
+}

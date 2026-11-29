@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>デイリートレンド調査レポート 第99回｜2026.11.30</title>
+<style>
+  :root {
+    --main: #D4722A;
+    --sub: #C25F18;
+    --accent: #F5C28A;
+    --text-brand: #A85513;
+    --bg: #FDFAF5;
+    --bg-card: #FFFFFF;
+    --bg-card2: #F7F1E8;
+    --border: #E5DACB;
+    --text: #3A3229;
+    --text-dim: #6B6157;
+    --text-faint: #938779;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  img, svg { max-width: 100%; }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px 16px 56px;
+    width: 100%;
+  }
+
+  header {
+    padding: 4px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #1A0F06;
+    background: linear-gradient(135deg, var(--main), var(--sub));
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--text);
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--text-brand); }
+  .period {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  .summary-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sub);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .summary-box .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-brand);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .summary-box p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--text);
+  }
+
+  .toc {
+    font-size: 12px;
+    color: var(--text-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .card.high {
+    border-left: 4px solid var(--main);
+    background: var(--bg-card2);
+  }
+  .card.mid {
+    border-left: 4px solid var(--border);
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .badge.high {
+    background: var(--main);
+    color: #1A0F06;
+  }
+  .badge.mid {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+  }
+  .badge.genre {
+    background: var(--accent);
+    color: #1A0F06;
+    border: none;
+  }
+  .date {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  .card h2 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .block {
+    margin-bottom: 12px;
+  }
+  .block:last-of-type {
+    margin-bottom: 14px;
+  }
+  .block .h {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-brand);
+    margin: 0 0 5px;
+    letter-spacing: 0.03em;
+  }
+  .card.mid .block .h {
+    color: var(--text-brand);
+  }
+  .block p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-dim);
+  }
+
+  .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--text-brand);
+    text-decoration: underline;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .source-link:active,
+  .source-link:hover {
+    color: var(--main);
+  }
+  .source-link .arrow {
+    flex-shrink: 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+  }
+  footer .archive {
+    margin-top: 14px;
+    text-align: left;
+  }
+  footer .archive p {
+    margin: 0 0 6px;
+    color: var(--text-faint);
+  }
+  footer .archive a {
+    color: var(--text-brand);
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 4px;
+  }
+  footer .archive a:hover { color: var(--main); }
+
+  @media (min-width: 480px) {
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">デイリートレンドレーダー ／ 第99回</span>
+    <h1>今日のトレンド調査<br><span class="accent">声・BGM・SE、dBの数値目安が判明</span></h1>
+    <p class="period">全4件・動画の作り方3件／AIツール1件</p>
+  </header>
+
+  <div class="summary-box">
+    <span class="label">今日の一言まとめ</span>
+    <p>AIツールのニュースはClaude Codeの音声入力改善を1本だけ拾えた。動画の作り方は声・BGM・効果音の音量をdBの数値で揃える話、画像編集プロンプトの3文構成、編集スタイルを11種類に分ける話の3本。どれも数字と型がはっきりしとるから、次のコマ作りからそのまま試せるで。</p>
+  </div>
+
+  <!-- 1: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-05-17</span>
+    </div>
+    <h2>声・BGM・SE、dBの数値目安が判明</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>個人クリエイターが、動画編集における声・BGM・効果音（SE）の音量バランスを、オーディオメーターのdB（デシベル）数値で示す記事を公開した。声は-6dB〜-12dBを目安にし、最大でも0dBを超えないようにする。BGMは声がある場面では-25dB〜-30dB、声のない場面（オープニングや場面転換）では-15dB〜-18dBまで上げてよいとしている。効果音（SE）は-12dB〜-18dBが目安で、声が始まるとBGMを下げ、終わると戻す「オーディオダッキング」も紹介している。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>漫画リールの音量を、声は-6dB付近、BGMは声がある間は-25dB前後・声のない間（冒頭や場面転換）は-15dB〜-18dB、効果音は-12dB〜-18dBという数値を目安に合わせられる。声が始まったらBGMを下げ、終わったら戻す操作も、この数値でそのまま試せる。</p>
+    </div>
+    <a class="source-link" href="https://library.libecity.com/articles/01KRSY27DG64WBT2FET4ZDT4S0" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> library.libecity.com/articles/01KRSY27DG64WBT2FET4ZDT4S0
+    </a>
+  </div>
+
+  <!-- 2: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-11-17</span>
+    </div>
+    <h2>画像編集プロンプト、3文構成がコツ</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>GPT Image 2（gpt-image-2）のプロンプトの書き方を解説する記事が公開された。画像を編集する際は「変更する部分」「保持する部分」「整合させる部分」の3つの文に分けて指示するのがコツだとし、「駐車中の車をビンテージの自転車に置き換える」という編集例で、変える対象と残す要素を別の文で分けて書く実例を示している。カメラの距離・角度・レイアウトを明示することや、正確に表示したい文言は引用符で囲むことも挙げている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>AIで写真を直す時、指示を「①変える部分」「②そのまま残す部分」「③全体を整える部分」の3文に分けて書くようにすると、意図しない所まで変わってしまう事故を減らせる。表示させたい文言がある時は引用符で囲んで書く、という点も合わせて試せる。</p>
+    </div>
+    <a class="source-link" href="https://pixverse.ai/ja/blog/gpt-image-2-review-and-prompt-guide" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> pixverse.ai/ja/blog/gpt-image-2-review-and-prompt-guide
+    </a>
+  </div>
+
+  <!-- 3: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-05-12</span>
+    </div>
+    <h2>動画編集11型、カット間隔を秒数で分類</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>動画編集サービスが、ショート動画の編集スタイルを11種類に分類し、それぞれの作り方を数値付きで解説する記事を公開した。解説系の「Vox型」は図解や文字情報を8〜10秒おきに挿入する構成とされ、テンポの速い「ブレインロット型」は0.6〜0.8秒ごとにカットするとされている。各スタイルには使いどころも付いている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>漫画リールのコマの間に、要点をまとめた図解や文字カードを8〜10秒に一度のペースで挟む組み方を試せる。</p>
+    </div>
+    <a class="source-link" href="https://www.opus.pro/blog/editing-aesthetics-dominating-short-form-2026" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> opus.pro/blog/editing-aesthetics-dominating-short-form-2026
+    </a>
+  </div>
+
+  <!-- 4: B 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">B：AIツール</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-11-25</span>
+    </div>
+    <h2>Claude Code、音声入力の自動停止を延長</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>Claude Codeのv2.1.332（2026年11月25日公開）で、音声入力が自動で止まるまでの時間が、無音15秒・最大2分から、無音60秒・最大10分に延長された。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>Claude Codeに声でまとまった指示や説明を話しかける時、考えながら長めに話しても前より途中で録音が切れにくくなった。声で指示を出す場面を、今までより気にせず試せる。</p>
+    </div>
+    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.332" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.332
+    </a>
+  </div>
+
+  <footer>
+    デイリートレンドレーダー 第99回<br>
+    2026年11月30日分
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1679,6 +1679,16 @@
       "url": "https://code.claude.com/docs/en/changelog#v2.1.332",
       "title": "Claude Code、音声入力の自動停止を延長",
       "date": "2026-11-30"
+    },
+    {
+      "url": "https://llamagen.ai/ja/blogs/location-bible-ai-comics",
+      "title": "AI漫画の背景、方角記述でブレ防止",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://llamagen.ai/ja/blogs/narration-first-motion-comic-pilot",
+      "title": "AIコマ動画、画像は余白広めに作る",
+      "date": "2026-12-01"
     }
   ]
 }

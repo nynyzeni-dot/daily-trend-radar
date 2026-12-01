@@ -1,9 +1,8 @@
 {
-  "date": "2026-12-01",
-  "count": 2,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-01.html",
+  "date": "2026-12-02",
+  "count": 1,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-02.html",
   "items": [
-    {"title": "AI漫画の背景、方角記述でブレ防止", "why": "漫画のコマ背景をAIで作る時、承認済みの背景画像を参照に使い位置は方角で記録すると、同じ場所なのに形が変わる事故を減らせる", "url": "https://llamagen.ai/ja/blogs/location-bible-ai-comics"},
-    {"title": "AIコマ動画、画像は余白広めに作る", "why": "同じ画像を複数カットで使い回す時、最初から余白を広く残して作り、動きは静止画で伝わらない時だけクロップや押し込みを足す", "url": "https://llamagen.ai/ja/blogs/narration-first-motion-comic-pilot"}
+    {"title": "漫画のコマ生成、試作で歩留まりを先に測る", "why": "本番前に数ページ分だけ試作して候補コマ・承認・保留・修正リクエストの数を記録すれば、週240コマのような本番全体でどれだけの生成が必要になるかを作業前に見積もれる", "url": "https://llamagen.ai/ja/blogs/240-comic-panels-weekly-cost-case"}
   ]
 }

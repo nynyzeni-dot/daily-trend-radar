@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>デイリートレンド調査レポート 第100回｜2026.12.01</title>
+<title>デイリートレンド調査レポート 第101回｜2026.12.02</title>
 <style>
   :root {
     --main: #D4722A;
@@ -234,14 +234,14 @@
 <div class="wrap">
 
   <header>
-    <span class="kicker">デイリートレンドレーダー ／ 第100回</span>
-    <h1>今日のトレンド調査<br><span class="accent">AI漫画の背景、方角記述でブレ防止</span></h1>
-    <p class="period">全2件・動画の作り方2件／AIツール0件</p>
+    <span class="kicker">デイリートレンドレーダー ／ 第101回</span>
+    <h1>今日のトレンド調査<br><span class="accent">漫画のコマ生成、試作で歩留まりを先に測る</span></h1>
+    <p class="period">全1件・動画の作り方1件／AIツール0件</p>
   </header>
 
   <div class="summary-box">
     <span class="label">今日の一言まとめ</span>
-    <p>今日はAIツールのニュースは拾えんかった（直近7日・週報と既出チェックの網に引っかかって残らんかった）。動画の作り方は2本とも漫画の背景・画像づくりを改善する地味な話やけど、実務にはすぐ刺さる内容やで。第100回まで来たから、気を抜かんと地道にいくで。</p>
+    <p>今日はAIツールのニュースはゼロ、動画の作り方の候補も粒が揃わんかって、残ったのは1本だけやった。中身は漫画コマ生成の「本番前にどれだけ試せば足りるか」を見積もる地味な話。週報（ai-news-weekly）との重複チェックもちゃんとやったで。</p>
   </div>
 
   <!-- 1: A 中 -->
@@ -251,46 +251,26 @@
       <span class="badge mid">重要度：中</span>
       <span class="date">公開2026-11-28</span>
     </div>
-    <h2>AI漫画の背景、方角記述でブレ防止</h2>
+    <h2>漫画のコマ生成、試作で歩留まりを先に測る</h2>
     <div class="block">
       <p class="h">何があったか</p>
-      <p>AIで漫画の背景を作る時に、同じ場所を複数のカットで再現する手法を検証した記事が公開された。駅の内観を写した「マスター画像」を1枚作り、そこから出発シーンと帰還シーンを生成する実験をしたところ、外観の画像を参照に使った帰還シーンは窓枠や椅子の構造が変わってしまい、内観マスターを参照に使った方がマスターに近い結果になったという。画面の左右はカメラの向きで変わってしまうため、「東側の壁にあるドア」のように方角で位置を記述する方法と、小道具の位置を「取る前」「出発」「帰還」「置いた後」の4つの状態で記録する台帳も紹介されている。</p>
+      <p>週240コマ規模の漫画制作を計画する記事が公開された。本番に入る前に3ページ・6コマずつの試作をしてみたところ、候補コマは18個、承認15コマ・保留3コマという結果になり、修正リクエストは2件、生成リクエストの総数は5件だったという。この「承認コマ数に対する生成リクエスト数」の比率（5／15）を使えば、週240コマのような本番全体でどれだけの生成が必要になるかを、作業に入る前に見積もれると提案している。ただし費用（通貨額）そのものは計測できておらず、サンプルも小規模なので長期的な歩留まりまでは分からない、と記事自身も認めている。</p>
     </div>
     <div class="block">
       <p class="h">明日から試せること</p>
-      <p>漫画のコマの背景をAIで作る時、承認済みの背景画像をそのつど参照に使い、位置は「左右」ではなく方角で記録しておくと、同じ場所のはずなのに壁や家具の形が変わってしまう事故を減らせる。</p>
+      <p>本番前に数ページ分だけ試作して「候補コマ」「承認」「保留」「修正リクエスト」の数を記録しておけば、週240コマのような本番全体でどれだけの生成が必要になるかを、作業前に見積もれるようになる。</p>
     </div>
-    <a class="source-link" href="https://llamagen.ai/ja/blogs/location-bible-ai-comics" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> llamagen.ai/ja/blogs/location-bible-ai-comics
-    </a>
-  </div>
-
-  <!-- 2: A 中 -->
-  <div class="card mid">
-    <div class="badge-row">
-      <span class="badge genre">A：動画の作り方</span>
-      <span class="badge mid">重要度：中</span>
-      <span class="date">公開2026-11-30</span>
-    </div>
-    <h2>AIコマ動画、画像は余白広めに作る</h2>
-    <div class="block">
-      <p class="h">何があったか</p>
-      <p>AIで作ったイラストにナレーションを乗せた60秒のモーションコミック（1枚の画像に動きを付けて見せる動画のこと）の制作過程を、実測つきで公開した記事があった。元になったイラストは4点のみで、それを8つのショットに使い回している。各ショットの開始・終了タイミングをまとめた上で、動きは必要な場合だけ加える方針を取り、まず静止画のまま使ってみて、情報が伝わらない場面だけクロップやゆっくりした押し込みを使ったという。</p>
-    </div>
-    <div class="block">
-      <p class="h">明日から試せること</p>
-      <p>同じ画像を複数のカットで使い回す時、最初から一番タイトなクロップにも耐えられるよう余白を広く残して作っておき、動きは静止画のままでは伝わらない場面だけクロップやゆっくりした押し込みを足す、という順番で試せる。</p>
-    </div>
-    <a class="source-link" href="https://llamagen.ai/ja/blogs/narration-first-motion-comic-pilot" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> llamagen.ai/ja/blogs/narration-first-motion-comic-pilot
+    <a class="source-link" href="https://llamagen.ai/ja/blogs/240-comic-panels-weekly-cost-case" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> llamagen.ai/ja/blogs/240-comic-panels-weekly-cost-case
     </a>
   </div>
 
   <footer>
-    デイリートレンドレーダー 第100回<br>
-    2026年12月1日分
+    デイリートレンドレーダー 第101回<br>
+    2026年12月2日分
     <div class="archive">
       <p>過去回一覧</p>
+      <a href="days/2026-12-02.html">2026-12-02（第101回）</a>
       <a href="days/2026-12-01.html">2026-12-01（第100回）</a>
       <a href="days/2026-11-30.html">2026-11-30（第99回）</a>
       <a href="days/2026-11-28.html">2026-11-28（第98回）</a>

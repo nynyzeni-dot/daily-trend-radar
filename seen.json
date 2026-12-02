@@ -1694,6 +1694,11 @@
       "url": "https://llamagen.ai/ja/blogs/240-comic-panels-weekly-cost-case",
       "title": "漫画のコマ生成、試作で歩留まりを先に測る",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.334",
+      "title": "クラウドタスク、単発実行とcron指定に対応",
+      "date": "2026-12-03"
     }
   ]
 }

@@ -1,12 +1,1 @@
-{
-  "date": "2026-12-03",
-  "count": 1,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-03.html",
-  "items": [
-    {
-      "title": "クラウドタスク、単発実行とcron指定に対応",
-      "why": "日報の自動実行設定をCustomのcron指定やOne-timeの単発実行に変えられる",
-      "url": "https://code.claude.com/docs/en/changelog#v2.1.334"
-    }
-  ]
-}
+{"date": "2026-12-04", "count": 0, "items": []}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>デイリートレンド調査レポート 第102回｜2026.12.03</title>
+<title>デイリートレンド調査レポート 第103回｜2026.12.05</title>
 <style>
   :root {
     --main: #D4722A;
@@ -234,42 +234,85 @@
 <div class="wrap">
 
   <header>
-    <span class="kicker">デイリートレンドレーダー ／ 第102回</span>
-    <h1>今日のトレンド調査<br><span class="accent">クラウドタスク、単発実行とcron指定に対応</span></h1>
-    <p class="period">全1件・動画の作り方0件／AIツール1件</p>
+    <span class="kicker">デイリートレンドレーダー ／ 第103回</span>
+    <h1>今日のトレンド調査<br><span class="accent">リール編集、数値基準7つが判明</span></h1>
+    <p class="period">全3件・動画の作り方3件／AIツール0件</p>
   </header>
 
   <div class="summary-box">
     <span class="label">今日の一言まとめ</span>
-    <p>今日は動画の作り方系の候補、ことごとく既出か抽象論で、1本も残らんかった。拾えたのはAIツールの話が1件だけ。中身は地味やけど、このレポートを毎日動かしとる仕組みそのものに関わる話やから、ちゃんと載せとく。</p>
+    <p>今日は動画の作り方系で3本拾えた。編集テクを数値で整理した記事、バズりを5工程で分解する手順、フックの効き目をインサイトで測る方法と、どれも明日からそのまま真似できる話や。AIツールの方は読み手に効くほどのネタが見当たらんかったから、無理に埋めず0件にしといた。</p>
   </div>
 
-  <!-- 1: B 中 -->
-  <div class="card mid">
+  <!-- 1: A 高 -->
+  <div class="card high">
     <div class="badge-row">
-      <span class="badge genre">B：AIツール</span>
-      <span class="badge mid">重要度：中</span>
-      <span class="date">公開2026-12-01</span>
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-02-04</span>
     </div>
-    <h2>クラウドタスク、単発実行とcron指定に対応</h2>
+    <h2>リール編集、数値基準7つが判明</h2>
     <div class="block">
       <p class="h">何があったか</p>
-      <p>Claude Codeのクラウド上で動くスケジュールタスク（旧ルーティン）の設定画面に、2026年12月1日のアップデートで「One-time（単発実行）」と「Custom（任意の周期を指定）」という頻度の選択肢が追加された。これまでは「毎時」「毎日」のような用意されたプリセットしか選べなかったが、今回から日時を指定した単発実行や、`0 */2 * * *`のような任意の周期（＝cron式。実行する分・時・日などを並べて書く、定期実行の指定方法のこと）を自分で作れるようになった。</p>
+      <p>リール編集の7つのポイントを、数値つきで具体的にまとめた記事。冒頭0〜1.5秒の視覚フック、3〜5秒おきのカット、BGMとSE（効果音のこと）の音量やEQ（周波数ごとの音の強さを調整すること）の数値、ループ編集の切り替え秒数に加えて、文字テロップのサイズ・縁取り・動きのタイミングまで細かく数値化されている。</p>
     </div>
     <div class="block">
       <p class="h">明日から試せること</p>
-      <p>このレポート自体がClaude Codeのクラウドスケジュールタスクとして毎日自動実行されている。その設定画面（claude.ai/code/routines）を開けば、「Custom」でcron式を入れて実行間隔を毎日以外のペースに変えたり、「One-time」で今回だけ別の時刻に1回だけ動かす、といった調整がすぐにできる。</p>
+      <p>漫画リールの文字テロップ作りに、この記事の数値基準をそのまま当てられる。見出し文字は画面の高さの25%以上の大きさにする、縁取りは2〜4px、強調して見せたい文字は0.8〜1.2秒だけ表示して5〜8秒おきに出す、という基準に沿って作り直せる。</p>
     </div>
-    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.334" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.334
+    <a class="source-link" href="https://edicionvideopro.com/?p=2264" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> edicionvideopro.com/?p=2264
+    </a>
+  </div>
+
+  <!-- 2: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-11-18</span>
+    </div>
+    <h2>バズるリール、CTAまで5工程で分析</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>バズっているリールを分解して分析するやり方を5つの工程で示した記事。冒頭3秒の見せ方→展開の区切り（ビート）→カットの間隔→CTA（行動喚起の呼びかけのこと）の効き目→自分のネタへの当てはめ、という順で見直す。実例では28秒の動画に14カット、呼びかけへの反応が約1900件あったことまで数値で示されている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>当たってる他の人のリールを見返す時、この5工程（冒頭の見せ方・展開の区切り・カットの間隔・呼びかけの効き目・自分のネタへの当てはめ）でメモを取りながら見ると、「なぜ伸びたか」を感覚やなく要素ごとに言葉にできる。次の漫画リールの構成を考える前のひと手間として使える。</p>
+    </div>
+    <a class="source-link" href="https://blog.chatplace.io/?p=9732" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> blog.chatplace.io/?p=9732
+    </a>
+  </div>
+
+  <!-- 3: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-09-04</span>
+    </div>
+    <h2>フックの効き目、3秒維持率で検証</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>バズるフックの条件（情報のギャップを開く・対象を絞る・無音でも伝わる・中身が看板に見合う）を整理した記事。検証のやり方として、インサイト（投稿ごとの再生データのこと）で3秒維持率を確認し、シェア数を再生数と比べる、という具体的な手順も示されている。3秒維持率が60%未満なら見直し、80%以上なら中身が看板に見合っていない疑いがある、という目安つき。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>リールを投稿した後、インサイトで3秒維持率とシェア数/再生数の比率を毎回チェックする習慣にすれば、「このフックが効いたかどうか」を感覚やなく数字で判断できるようになる。60%を下回ったら、その回の冒頭の作りを見直す目印にできる。</p>
+    </div>
+    <a class="source-link" href="https://blitzcutai.com/blog/what-makes-a-reel-hook-viral" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> blitzcutai.com/blog/what-makes-a-reel-hook-viral
     </a>
   </div>
 
   <footer>
-    デイリートレンドレーダー 第102回<br>
-    2026年12月3日分
+    デイリートレンドレーダー 第103回<br>
+    2026年12月5日分
     <div class="archive">
       <p>過去回一覧</p>
+      <a href="days/2026-12-05.html">2026-12-05（第103回）</a>
       <a href="days/2026-12-03.html">2026-12-03（第102回）</a>
       <a href="days/2026-12-02.html">2026-12-02（第101回）</a>
       <a href="days/2026-12-01.html">2026-12-01（第100回）</a>

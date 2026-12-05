@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>デイリートレンド調査レポート 第104回｜2026.12.06</title>
+<style>
+  :root {
+    --main: #D4722A;
+    --sub: #C25F18;
+    --accent: #F5C28A;
+    --text-brand: #A85513;
+    --bg: #FDFAF5;
+    --bg-card: #FFFFFF;
+    --bg-card2: #F7F1E8;
+    --border: #E5DACB;
+    --text: #3A3229;
+    --text-dim: #6B6157;
+    --text-faint: #938779;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  img, svg { max-width: 100%; }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px 16px 56px;
+    width: 100%;
+  }
+
+  header {
+    padding: 4px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #1A0F06;
+    background: linear-gradient(135deg, var(--main), var(--sub));
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--text);
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--text-brand); }
+  .period {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  .summary-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sub);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .summary-box .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-brand);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .summary-box p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--text);
+  }
+
+  .toc {
+    font-size: 12px;
+    color: var(--text-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .card.high {
+    border-left: 4px solid var(--main);
+    background: var(--bg-card2);
+  }
+  .card.mid {
+    border-left: 4px solid var(--border);
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .badge.high {
+    background: var(--main);
+    color: #1A0F06;
+  }
+  .badge.mid {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+  }
+  .badge.genre {
+    background: var(--accent);
+    color: #1A0F06;
+    border: none;
+  }
+  .date {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  .card h2 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .block {
+    margin-bottom: 12px;
+  }
+  .block:last-of-type {
+    margin-bottom: 14px;
+  }
+  .block .h {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-brand);
+    margin: 0 0 5px;
+    letter-spacing: 0.03em;
+  }
+  .card.mid .block .h {
+    color: var(--text-brand);
+  }
+  .block p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-dim);
+  }
+
+  .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--text-brand);
+    text-decoration: underline;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .source-link:active,
+  .source-link:hover {
+    color: var(--main);
+  }
+  .source-link .arrow {
+    flex-shrink: 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+  }
+  footer .archive {
+    margin-top: 14px;
+    text-align: left;
+  }
+  footer .archive p {
+    margin: 0 0 6px;
+    color: var(--text-faint);
+  }
+  footer .archive a {
+    color: var(--text-brand);
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 4px;
+  }
+  footer .archive a:hover { color: var(--main); }
+
+  @media (min-width: 480px) {
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">デイリートレンドレーダー ／ 第104回</span>
+    <h1>今日のトレンド調査<br><span class="accent">冒頭フック、型11種をテンプレ化</span></h1>
+    <p class="period">全4件・動画の作り方4件／AIツール0件</p>
+  </header>
+
+  <div class="summary-box">
+    <span class="label">今日の一言まとめ</span>
+    <p>今日は動画の作り方系で4本拾えた。フックの型11種とテロップのpx基準は漫画リールにそのまま当てられるし、構成を4区間に割る考え方とカット・音声の数値は、実写が始まった時にも効いてくるやつや。AIツールの方は読み手に効くほどのネタが見当たらんかったから、無理に埋めず0件にしといた。</p>
+  </div>
+
+  <!-- 1: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-11-20</span>
+    </div>
+    <h2>冒頭フック、型11種をテンプレ化</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>リール冒頭3秒で使えるフックの型を11種類、テンプレートと例文つきで整理した記事。「ハイパースペシフィックな関連性」「DMトリガー」「矛盾」「本格的なリアクション」「POV」「高速タイムフレーム」「隠された知識」「統計優先」の8つにはテンプレート・例文・向いているジャンルが付き、残りの「結果優先」「間違いと修正」「すでに聞かれている質問」の3つは例文中心で簡潔にまとまっている。無音で見る視聴者向けに、最初のフレームに文字を重ねる対策も触れられている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女の漫画リールは声を入れず文字で見せる作りなので、冒頭のセリフやテキストをこの11種類の型（矛盾・POV・高速タイムフレーム等）に当てはめて作り直せる。最初のフレームに文字を重ねる作り方も、音声なしの漫画リールにそのまま使える。</p>
+    </div>
+    <a class="source-link" href="https://blitzcutai.com/ja/blog/インスタリール-フック" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> blitzcutai.com/ja/blog/インスタリール-フック
+    </a>
+  </div>
+
+  <!-- 2: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-06-12</span>
+    </div>
+    <h2>ショート動画、構成を4区間に分解</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>ショート動画のおすすめ表示の仕組みと、AI編集ツールを使った制作フローを紹介した記事。20〜35秒の動画を「0〜2秒で課題提示→3〜8秒で証拠→9〜22秒で解決策→23〜30秒で結果」の4区間に分ける構成の目安と、尺だけを変えて比較する検証方法（12秒版と28秒版を比べる例）が紹介されている。視聴維持率は「2秒地点・中間点・最後の2秒」で確認するとされる。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女の漫画リールの台本を組む時、この4区間の時間配分をそのまま当てはめて構成を作り直せる。新作を出す時に尺だけを変えた2パターンを作って、視聴維持率を2秒地点・中間点・最後の2秒で比較する検証もそのまま真似できる。</p>
+    </div>
+    <a class="source-link" href="https://www.capcut.com/create/short-video-discovery-2026-ai-editing" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> capcut.com/create/short-video-discovery-2026-ai-editing
+    </a>
+  </div>
+
+  <!-- 3: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-11-20</span>
+    </div>
+    <h2>テロップ文字サイズ、px基準が判明</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>Instagramリール（1080×1920）のテロップ文字サイズの基準値をまとめた記事。最低限読み取れるサイズは48〜55px、標準は60〜75px、強調用のハードマキシマムは100pxとされ、標準の60〜75pxはフレーム高さの3.1〜3.9%に相当するという比率表記もある。安全領域として、キャプションは幅約850px以下、下端から約700〜1,000pxの位置に置くことが勧められている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女の漫画リールは声なし・文字読ませ型なので、テロップのフォントサイズをこの基準（標準60〜75px、強調は100px前後）で統一し、配置も幅850px以下・下端700〜1,000pxの安全領域に収めて作り直せる。</p>
+    </div>
+    <a class="source-link" href="https://blitzcutai.com/ja/blog/インスタリール-テロップ-文字サイズ" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> blitzcutai.com/ja/blog/インスタリール-テロップ-文字サイズ
+    </a>
+  </div>
+
+  <!-- 4: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-05-12</span>
+    </div>
+    <h2>バズる動画、カットと音声に数値基準</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>バズった動画に共通する8つの手口をまとめた記事。カットは自然な区切りを待たず、そこより0.3秒早く切ると視聴者が頭の中で続きを補って見続けるとされる。字幕は0.5秒以内に大きく高コントラストで表示。冒頭の音声調整には「2分だけ使う」という時間の目安があり、声の音量をピーク-6〜-3dBに合わせ、BGMがあるなら200msのフェードインを加え、ノイズ除去を行うという手順が示されている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女の動画編集に、声の音量をピーク-6〜-3dBに合わせる基準とBGMの200msフェードインの数値をそのまま使える。実写の自撮り動画で声が入るようになったら、まずこの声の音量基準を当てはめられる。カットを0.3秒早める判断も、次の編集でそのまま試せる。</p>
+    </div>
+    <a class="source-link" href="https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> opus.pro/blog/viral-tiktoks-first-3-seconds-2026
+    </a>
+  </div>
+
+  <footer>
+    デイリートレンドレーダー 第104回<br>
+    2026年12月6日分
+    <div class="archive">
+      <p>過去回一覧</p>
+      <a href="days/2026-12-06.html">2026-12-06（第104回）</a>
+      <a href="days/2026-12-05.html">2026-12-05（第103回）</a>
+      <a href="days/2026-12-03.html">2026-12-03（第102回）</a>
+      <a href="days/2026-12-02.html">2026-12-02（第101回）</a>
+      <a href="days/2026-12-01.html">2026-12-01（第100回）</a>
+      <a href="days/2026-11-30.html">2026-11-30（第99回）</a>
+      <a href="days/2026-11-28.html">2026-11-28（第98回）</a>
+      <a href="days/2026-11-27.html">2026-11-27（第97回）</a>
+      <a href="days/2026-11-26.html">2026-11-26（第96回）</a>
+      <a href="days/2026-11-25.html">2026-11-25（第95回）</a>
+      <a href="days/2026-11-24.html">2026-11-24（第94回）</a>
+      <a href="days/2026-11-23.html">2026-11-23（第93回）</a>
+      <a href="days/2026-11-22.html">2026-11-22（第92回）</a>
+      <a href="days/2026-11-21.html">2026-11-21（第91回）</a>
+      <a href="days/2026-11-20.html">2026-11-20（第90回）</a>
+      <a href="days/2026-11-19.html">2026-11-19（第89回）</a>
+      <a href="days/2026-11-18.html">2026-11-18（第88回）</a>
+      <a href="days/2026-11-17.html">2026-11-17（第87回）</a>
+      <a href="days/2026-11-16.html">2026-11-16（第86回）</a>
+      <a href="days/2026-11-15.html">2026-11-15（第85回）</a>
+      <a href="days/2026-11-14.html">2026-11-14（第84回）</a>
+      <a href="days/2026-11-13.html">2026-11-13（第83回）</a>
+      <a href="days/2026-11-12.html">2026-11-12（第82回）</a>
+      <a href="days/2026-11-11.html">2026-11-11（第81回）</a>
+      <a href="days/2026-11-10.html">2026-11-10（第80回）</a>
+      <a href="days/2026-11-09.html">2026-11-09（第79回）</a>
+      <a href="days/2026-11-08.html">2026-11-08（第78回）</a>
+      <a href="days/2026-11-07.html">2026-11-07（第77回）</a>
+      <a href="days/2026-11-06.html">2026-11-06（第76回）</a>
+      <a href="days/2026-11-05.html">2026-11-05（第75回）</a>
+      <a href="days/2026-11-04.html">2026-11-04（第74回）</a>
+      <a href="days/2026-11-03.html">2026-11-03（第73回）</a>
+      <a href="days/2026-11-02.html">2026-11-02（第72回）</a>
+      <a href="days/2026-11-01.html">2026-11-01（第71回）</a>
+      <a href="days/2026-10-31.html">2026-10-31（第70回）</a>
+      <a href="days/2026-10-30.html">2026-10-30（第69回）</a>
+      <a href="days/2026-10-29.html">2026-10-29（第68回）</a>
+      <a href="days/2026-10-28.html">2026-10-28（第67回）</a>
+      <a href="days/2026-10-27.html">2026-10-27（第66回）</a>
+      <a href="days/2026-10-26.html">2026-10-26（第65回）</a>
+      <a href="days/2026-10-25.html">2026-10-25（第64回）</a>
+      <a href="days/2026-10-24.html">2026-10-24（第63回）</a>
+      <a href="days/2026-10-23.html">2026-10-23（第62回）</a>
+      <a href="days/2026-10-22.html">2026-10-22（第61回）</a>
+      <a href="days/2026-10-21.html">2026-10-21（第60回）</a>
+      <a href="days/2026-10-20.html">2026-10-20（第59回）</a>
+      <a href="days/2026-10-19.html">2026-10-19（第58回）</a>
+      <a href="days/2026-10-18.html">2026-10-18（第57回）</a>
+      <a href="days/2026-10-17.html">2026-10-17（第56回）</a>
+      <a href="days/2026-10-16.html">2026-10-16（第55回）</a>
+      <a href="days/2026-10-15.html">2026-10-15（第54回）</a>
+      <a href="days/2026-10-14.html">2026-10-14（第53回）</a>
+      <a href="days/2026-10-13.html">2026-10-13（第52回）</a>
+      <a href="days/2026-10-11.html">2026-10-11（第51回）</a>
+      <a href="days/2026-10-10.html">2026-10-10（第50回）</a>
+      <a href="days/2026-10-09.html">2026-10-09（第49回）</a>
+      <a href="days/2026-10-08.html">2026-10-08（第48回）</a>
+      <a href="days/2026-10-07.html">2026-10-07（第47回）</a>
+      <a href="days/2026-10-06.html">2026-10-06（第46回）</a>
+      <a href="days/2026-10-05.html">2026-10-05（第45回）</a>
+      <a href="days/2026-10-04.html">2026-10-04（第44回）</a>
+      <a href="days/2026-10-03.html">2026-10-03（第43回）</a>
+      <a href="days/2026-10-02.html">2026-10-02（第42回）</a>
+      <a href="days/2026-10-01.html">2026-10-01（第41回）</a>
+      <a href="days/2026-09-30.html">2026-09-30（第40回）</a>
+      <a href="days/2026-09-28.html">2026-09-28（第39回）</a>
+      <a href="days/2026-09-27.html">2026-09-27（第38回）</a>
+      <a href="days/2026-09-26.html">2026-09-26（第37回）</a>
+      <a href="days/2026-09-25.html">2026-09-25（第36回）</a>
+      <a href="days/2026-09-24.html">2026-09-24（第35回）</a>
+      <a href="days/2026-09-23.html">2026-09-23（第34回）</a>
+      <a href="days/2026-09-22.html">2026-09-22（第33回）</a>
+      <a href="days/2026-09-21.html">2026-09-21（第32回）</a>
+      <a href="days/2026-09-20.html">2026-09-20（第31回）</a>
+      <a href="days/2026-09-19.html">2026-09-19（第30回）</a>
+      <a href="days/2026-09-18.html">2026-09-18（第29回）</a>
+      <a href="days/2026-09-17.html">2026-09-17（第28回）</a>
+      <a href="days/2026-09-16.html">2026-09-16（第27回）</a>
+      <a href="days/2026-09-15.html">2026-09-15（第26回）</a>
+      <a href="days/2026-09-14.html">2026-09-14（第25回）</a>
+      <a href="days/2026-09-13.html">2026-09-13（第24回）</a>
+      <a href="days/2026-09-12.html">2026-09-12（第23回）</a>
+      <a href="days/2026-09-11.html">2026-09-11（第22回）</a>
+      <a href="days/2026-09-10.html">2026-09-10（第21回）</a>
+      <a href="days/2026-09-09.html">2026-09-09（第20回）</a>
+      <a href="days/2026-09-08.html">2026-09-08（第19回）</a>
+      <a href="days/2026-09-07.html">2026-09-07（第18回）</a>
+      <a href="days/2026-09-06.html">2026-09-06（第17回）</a>
+      <a href="days/2026-09-05.html">2026-09-05（第16回）</a>
+      <a href="days/2026-09-04.html">2026-09-04（第15回）</a>
+      <a href="days/2026-09-03.html">2026-09-03（第14回）</a>
+      <a href="days/2026-09-02.html">2026-09-02（第13回）</a>
+      <a href="days/2026-09-01.html">2026-09-01（第12回）</a>
+      <a href="days/2026-08-31.html">2026-08-31（第11回）</a>
+      <a href="days/2026-08-30.html">2026-08-30（第10回）</a>
+      <a href="days/2026-08-29.html">2026-08-29（第9回）</a>
+      <a href="days/2026-08-28.html">2026-08-28（第8回）</a>
+      <a href="days/2026-08-27.html">2026-08-27（第7回）</a>
+      <a href="days/2026-08-26.html">2026-08-26（第6回）</a>
+      <a href="days/2026-08-25.html">2026-08-25（第5回）</a>
+      <a href="days/2026-08-24.html">2026-08-24（第4回）</a>
+      <a href="days/2026-08-23.html">2026-08-23（第3回）</a>
+      <a href="days/2026-08-22.html">2026-08-22（第2回）</a>
+      <a href="days/2026-08-21.html">2026-08-21（第1回）</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "count": 4,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-06.html",
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-07.html",
   "items": [
-    {"title": "冒頭フック、型11種をテンプレ化", "why": "漫画リールの冒頭セリフ・テキストを、矛盾・POV・高速タイムフレームなどの型に当てはめて作り直せる", "url": "https://blitzcutai.com/ja/blog/インスタリール-フック"},
-    {"title": "ショート動画、構成を4区間に分解", "why": "漫画リールの台本を0〜2秒・3〜8秒・9〜22秒・23〜30秒の4区間に当てはめて組み直せる", "url": "https://www.capcut.com/create/short-video-discovery-2026-ai-editing"},
-    {"title": "テロップ文字サイズ、px基準が判明", "why": "テロップのフォントサイズを標準60〜75px・強調100px前後、配置も幅850px以下に統一できる", "url": "https://blitzcutai.com/ja/blog/インスタリール-テロップ-文字サイズ"},
-    {"title": "バズる動画、カットと音声に数値基準", "why": "声の音量をピーク-6〜-3dB、BGMのフェードインを200msにそのまま合わせられる", "url": "https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026"}
+    {"title": "リール速度、場面別の倍速基準が判明", "why": "会話は1倍、作業過程は2〜3倍、見せ場は0.5倍という速度の数値を場面ごとに当てはめて作り直せる", "url": "https://blitzcutai.com/ja/blog/インスタリール-倍速"},
+    {"title": "テロップ位置、3媒体の安全領域が判明", "why": "テロップ配置を中央900×1440px・下端370px以上離す安全領域に収めて作り直せる", "url": "https://blitzcutai.com/ja/blog/ショート動画-テロップ-位置"},
+    {"title": "Claude Code、長時間使用時の不具合が解消", "why": "議事録整理や資料作成で長時間使う日でも重くなったり固まったりしにくくなる", "url": "https://code.claude.com/docs/en/changelog#v2.1.333"},
+    {"title": "字幕の無音しきい値、数値で判明", "why": "無音を詰める基準をテンポ重視0.3秒・自然なペース0.5秒の数値に置き換えられる", "url": "https://blitzcutai.com/ja/blog/youtubeショート-字幕-入れ方"}
   ]
 }

@@ -1,11 +1,10 @@
 {
-  "date": "2026-12-07",
-  "count": 4,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-07.html",
+  "date": "2026-12-08",
+  "count": 3,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-08.html",
   "items": [
-    {"title": "リール速度、場面別の倍速基準が判明", "why": "会話は1倍、作業過程は2〜3倍、見せ場は0.5倍という速度の数値を場面ごとに当てはめて作り直せる", "url": "https://blitzcutai.com/ja/blog/インスタリール-倍速"},
-    {"title": "テロップ位置、3媒体の安全領域が判明", "why": "テロップ配置を中央900×1440px・下端370px以上離す安全領域に収めて作り直せる", "url": "https://blitzcutai.com/ja/blog/ショート動画-テロップ-位置"},
-    {"title": "Claude Code、長時間使用時の不具合が解消", "why": "議事録整理や資料作成で長時間使う日でも重くなったり固まったりしにくくなる", "url": "https://code.claude.com/docs/en/changelog#v2.1.333"},
-    {"title": "字幕の無音しきい値、数値で判明", "why": "無音を詰める基準をテンポ重視0.3秒・自然なペース0.5秒の数値に置き換えられる", "url": "https://blitzcutai.com/ja/blog/youtubeショート-字幕-入れ方"}
+    {"title": "パンチイン、回数と倍率の基準判明", "why": "パンチイン（ズーム）を使う回数を1分2〜3回、倍率を5〜10%に抑える基準にそのまま置き換えられる", "url": "https://cut.pro/ja/blog/short-video-editing-rhythm-2026"},
+    {"title": "テロップと画面変化、間隔の基準判明", "why": "カットやテロップの差し替えを1.5〜2秒に1回のペースで入れ、テロップの初表示を再生開始1秒以内にする基準に置き換えられる", "url": "https://aibrify.com/en/blog/youtube-shorts-retention-curve-playbook"},
+    {"title": "Notionに議事録AIが新登場", "why": "議事録整理が録音の文字起こしと要約を自動で作る形に置き換えられる", "url": "https://www.notion.com/ja/releases/2026-12-01"}
   ]
 }

@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-08",
-  "count": 3,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-08.html",
+  "date": "2026-12-09",
+  "count": 4,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-09.html",
   "items": [
-    {"title": "パンチイン、回数と倍率の基準判明", "why": "パンチイン（ズーム）を使う回数を1分2〜3回、倍率を5〜10%に抑える基準にそのまま置き換えられる", "url": "https://cut.pro/ja/blog/short-video-editing-rhythm-2026"},
-    {"title": "テロップと画面変化、間隔の基準判明", "why": "カットやテロップの差し替えを1.5〜2秒に1回のペースで入れ、テロップの初表示を再生開始1秒以内にする基準に置き換えられる", "url": "https://aibrify.com/en/blog/youtube-shorts-retention-curve-playbook"},
-    {"title": "Notionに議事録AIが新登場", "why": "議事録整理が録音の文字起こしと要約を自動で作る形に置き換えられる", "url": "https://www.notion.com/ja/releases/2026-12-01"}
+    {"title": "スケジュール実行、スキップ・二重発火を修正", "why": "VPSの定期実行で*/11・*/55分指定をしていれば、スキップや二重発火の心当たりに説明がつく", "url": "https://code.claude.com/docs/en/changelog#v2.1.339"},
+    {"title": "テロップの色、具体的な配色基準が判明", "why": "漫画リールのテロップを白地+黒アウトライン2〜3px+アクセント1色の配色基準に置き換えられる", "url": "https://blitzcutai.com/ja/blog/インスタリール-テロップ-色"},
+    {"title": "視聴維持の落ち方で原因が分かる表", "why": "投稿後に視聴維持曲線の落ち方を4パターンの表と見比べて、該当する修正案を次の編集で試せる", "url": "https://www.revid.ai/blog/how-to-make-cool-edits"},
+    {"title": "ループ動画の作り方、3要素が判明", "why": "漫画リールの終わりを、セットアップ・リピート・ペイオフの3要素で冒頭に戻る作りに置き換えられる", "url": "https://www.capcut.com/create/looping-narrative-hooks-watch-time"}
   ]
 }

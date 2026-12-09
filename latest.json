@@ -1,11 +1,10 @@
 {
-  "date": "2026-12-09",
-  "count": 4,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-09.html",
+  "date": "2026-12-10",
+  "count": 3,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-10.html",
   "items": [
-    {"title": "スケジュール実行、スキップ・二重発火を修正", "why": "VPSの定期実行で*/11・*/55分指定をしていれば、スキップや二重発火の心当たりに説明がつく", "url": "https://code.claude.com/docs/en/changelog#v2.1.339"},
-    {"title": "テロップの色、具体的な配色基準が判明", "why": "漫画リールのテロップを白地+黒アウトライン2〜3px+アクセント1色の配色基準に置き換えられる", "url": "https://blitzcutai.com/ja/blog/インスタリール-テロップ-色"},
-    {"title": "視聴維持の落ち方で原因が分かる表", "why": "投稿後に視聴維持曲線の落ち方を4パターンの表と見比べて、該当する修正案を次の編集で試せる", "url": "https://www.revid.ai/blog/how-to-make-cool-edits"},
-    {"title": "ループ動画の作り方、3要素が判明", "why": "漫画リールの終わりを、セットアップ・リピート・ペイオフの3要素で冒頭に戻る作りに置き換えられる", "url": "https://www.capcut.com/create/looping-narrative-hooks-watch-time"}
+    {"title": "テロップデザイン、3スタイルに整理", "why": "声なしの漫画リールは、単語ごとの動きをつけない「きれいな文章」スタイルで1〜2行表示に揃えられる", "url": "https://blitzcutai.com/ja/blog/インスタリール-テロップ-デザイン"},
+    {"title": "テロップフォント、太めのゴシック体が基準", "why": "漫画リールのテロップフォントを太めのゴシック体に揃え、1行42文字以内・表示1〜3秒の基準に合わせられる", "url": "https://blitzcutai.com/ja/blog/インスタリール-フォント"},
+    {"title": "Accept editsモード、mv前に確認が必須に", "why": "VPSやPCでAccept editsモードの自動化を組んでいる場合、mv前の許可ルールを先に設定しておく必要がある", "url": "https://code.claude.com/docs/en/changelog#v2.1.340"}
   ]
 }

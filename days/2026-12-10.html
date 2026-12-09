@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>デイリートレンド調査レポート 第108回｜2026.12.10</title>
+<style>
+  :root {
+    --main: #D4722A;
+    --sub: #C25F18;
+    --accent: #F5C28A;
+    --text-brand: #A85513;
+    --bg: #FDFAF5;
+    --bg-card: #FFFFFF;
+    --bg-card2: #F7F1E8;
+    --border: #E5DACB;
+    --text: #3A3229;
+    --text-dim: #6B6157;
+    --text-faint: #938779;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  img, svg { max-width: 100%; }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px 16px 56px;
+    width: 100%;
+  }
+
+  header {
+    padding: 4px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #1A0F06;
+    background: linear-gradient(135deg, var(--main), var(--sub));
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--text);
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--text-brand); }
+  .period {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  .summary-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sub);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .summary-box .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-brand);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .summary-box p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--text);
+  }
+
+  .toc {
+    font-size: 12px;
+    color: var(--text-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .card.high {
+    border-left: 4px solid var(--main);
+    background: var(--bg-card2);
+  }
+  .card.mid {
+    border-left: 4px solid var(--border);
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .badge.high {
+    background: var(--main);
+    color: #1A0F06;
+  }
+  .badge.mid {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+  }
+  .badge.genre {
+    background: var(--accent);
+    color: #1A0F06;
+    border: none;
+  }
+  .date {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  .card h2 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .block {
+    margin-bottom: 12px;
+  }
+  .block:last-of-type {
+    margin-bottom: 14px;
+  }
+  .block .h {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-brand);
+    margin: 0 0 5px;
+    letter-spacing: 0.03em;
+  }
+  .card.mid .block .h {
+    color: var(--text-brand);
+  }
+  .block p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-dim);
+  }
+
+  .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--text-brand);
+    text-decoration: underline;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .source-link:active,
+  .source-link:hover {
+    color: var(--main);
+  }
+  .source-link .arrow {
+    flex-shrink: 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">デイリートレンドレーダー ／ 第108回</span>
+    <h1>今日のトレンド調査<br><span class="accent">テロップデザイン、3スタイルに整理</span></h1>
+    <p class="period">全3件・動画の作り方2件／AIツール1件</p>
+  </header>
+
+  <div class="summary-box">
+    <span class="label">今日の一言まとめ</span>
+    <p>今日は動画の作り方系で2本、Claude Codeの地味な仕様変更が1本。テロップは声なしの漫画リールやから「きれいな文章」スタイルで1〜2行表示、フォントは太めのゴシック体に揃える基準がそのまま使える。Claude Code側はAccept editsモードでmv（ファイル移動）の前に確認が入るようになったから、VPSやPCでスケジュール実行してる人は一回設定を見直した方がええで。</p>
+  </div>
+
+  <!-- 1: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-11-20</span>
+    </div>
+    <h2>テロップデザイン、3スタイルに整理</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>Instagramリールのテロップ（＝動画に焼き込む字幕）デザインを3つのスタイルに整理した記事。①発話に合わせて単語を一言ずつ表示し、今話している語だけ色やサイズで目立たせる「カラオケ風」、②半透明の角丸ボックスに文字を入れて背景が複雑でも読みやすくする「ハイライトボックス」、③単語ごとの動きをつけず1〜2行の完全な文をそのままブロック表示する「きれいな文章」の3種類。文字の高さはフレーム高さの6〜8%、アウトラインは2〜3px、ハイライトボックスの不透明度は65〜80%という数値も示されている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女の漫画リールは声が入らず文字を読ませる作りなので、単語ごとの動きをつけない「きれいな文章」スタイルで1〜2行のブロック表示に揃えられる。文字の高さをフレーム高さの6〜8%に合わせる、という数値もそのまま次の編集で使える。</p>
+    </div>
+    <a class="source-link" href="https://blitzcutai.com/ja/blog/インスタリール-テロップ-デザイン" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> blitzcutai.com/ja/blog/インスタリール-テロップ-デザイン
+    </a>
+  </div>
+
+  <!-- 2: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-11-20</span>
+    </div>
+    <h2>テロップフォント、太めのゴシック体が基準</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>リールの字幕フォント選びをまとめた記事。おすすめは太めのゴシック体（Montserrat Bold、Anton、League Spartan、Poppins Bold、Open Sans Bold）で、細い書体や手書き風（Helvetica Neue Light、Roboto Thin、Pacifico、Playfair Display、Times New Roman）は避けるべきとされる。文字の高さはフレーム高さの7〜10%（1080×1920で約154px相当）、アウトラインは2〜4px、1行の文字数はNetflix基準で最大42文字、1つのキャプションを読む時間は1〜3秒が目安とされている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>漫画リールのテロップフォントを、この太めのゴシック体の基準（記事が挙げるMontserrat BoldやAntonなど）に沿って選び直せる。1行の文字数を42文字以内に収め、1つのキャプションの表示時間を1〜3秒の目安に合わせる、という基準も次の編集でそのまま使える。</p>
+    </div>
+    <a class="source-link" href="https://blitzcutai.com/ja/blog/インスタリール-フォント" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> blitzcutai.com/ja/blog/インスタリール-フォント
+    </a>
+  </div>
+
+  <!-- 3: B 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">B：AIツール</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-12-08</span>
+    </div>
+    <h2>Accept editsモード、mv前に確認が必須に</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>Claude Codeの更新（v2.1.340、2026年12月8日公開）で、「Accept edits」モード（ファイルの変更を自動で承認しながら進めるモード）の挙動が変わり、ファイルを移動する`mv`コマンドを実行する前に毎回確認を求めるようになった。ヘッドレス実行・バックグラウンド実行・スケジュール実行でこのモードを使う場合は、`Bash(mv *)`のような許可ルールを自分で設定しておかないと、確認待ちで処理が止まってしまう。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女がVPSやPC上でClaude CodeのAccept editsモードを使い、スケジュール実行やバックグラウンド実行でファイル移動を含む自動化を組んでいる場合、このバージョン以降は`Bash(mv *)`のような許可ルールを先に設定しておかないと、ファイル移動の確認待ちで処理が止まる形になると分かる。</p>
+    </div>
+    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.340" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.340
+    </a>
+  </div>
+
+  <footer>
+    デイリートレンドレーダー 第108回<br>
+    2026年12月10日分
+  </footer>
+
+</div>
+</body>
+</html>

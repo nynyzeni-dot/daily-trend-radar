@@ -1,10 +1,1 @@
-{
-  "date": "2026-12-10",
-  "count": 3,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-10.html",
-  "items": [
-    {"title": "テロップデザイン、3スタイルに整理", "why": "声なしの漫画リールは、単語ごとの動きをつけない「きれいな文章」スタイルで1〜2行表示に揃えられる", "url": "https://blitzcutai.com/ja/blog/インスタリール-テロップ-デザイン"},
-    {"title": "テロップフォント、太めのゴシック体が基準", "why": "漫画リールのテロップフォントを太めのゴシック体に揃え、1行42文字以内・表示1〜3秒の基準に合わせられる", "url": "https://blitzcutai.com/ja/blog/インスタリール-フォント"},
-    {"title": "Accept editsモード、mv前に確認が必須に", "why": "VPSやPCでAccept editsモードの自動化を組んでいる場合、mv前の許可ルールを先に設定しておく必要がある", "url": "https://code.claude.com/docs/en/changelog#v2.1.340"}
-  ]
-}
+{"date": "2026-12-11", "count": 0, "items": []}

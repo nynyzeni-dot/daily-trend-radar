@@ -1,1 +1,11 @@
-{"date": "2026-12-11", "count": 0, "items": []}
+{
+  "date": "2026-12-12",
+  "count": 4,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-12.html",
+  "items": [
+    {"title": "視聴維持率グラフ、4つの型で診断", "why": "投稿したリールの視聴維持率グラフを4つの型に当てて見直し、Trial Reelsで一点だけ変えた版を試せる", "url": "https://creatorflow.so/blog/instagram-reels-retention-graph/"},
+    {"title": "リールの冒頭フック、3つの型", "why": "漫画リールの冒頭1〜2文を3つの型に当てて3案作り、「So what」テストで1案を選べる", "url": "https://www.opus.pro/blog/facebook-reels-hook-formulas"},
+    {"title": "Bロールは40%が伸びる目安", "why": "漫画リールのカットや別アングル映像の割合を、約40%を目安に組み立て直せる", "url": "https://www.opus.pro/blog/does-b-roll-increase-watch-time"},
+    {"title": "サンドボックスのSSH読み込み制限", "why": "サンドボックス実行でSSH・クラウドのログイン情報を使う処理が止まったら、sandbox.filesystem.allowReadを設定すれば直る", "url": "https://code.claude.com/docs/en/changelog#v2.1.341"}
+  ]
+}

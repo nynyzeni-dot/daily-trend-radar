@@ -1804,6 +1804,26 @@
       "url": "https://code.claude.com/docs/en/changelog#v2.1.340",
       "title": "Accept editsモード、mv前に確認が必須に",
       "date": "2026-12-10"
+    },
+    {
+      "url": "https://creatorflow.so/blog/instagram-reels-retention-graph/",
+      "title": "視聴維持率グラフ、4つの型で診断",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.opus.pro/blog/facebook-reels-hook-formulas",
+      "title": "リールの冒頭フック、3つの型",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.opus.pro/blog/does-b-roll-increase-watch-time",
+      "title": "Bロールは40%が伸びる目安",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.341",
+      "title": "サンドボックスのSSH読み込み制限",
+      "date": "2026-12-12"
     }
   ]
 }

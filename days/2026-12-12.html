@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>デイリートレンド調査レポート 第109回｜2026.12.12</title>
+<style>
+  :root {
+    --main: #D4722A;
+    --sub: #C25F18;
+    --accent: #F5C28A;
+    --text-brand: #A85513;
+    --bg: #FDFAF5;
+    --bg-card: #FFFFFF;
+    --bg-card2: #F7F1E8;
+    --border: #E5DACB;
+    --text: #3A3229;
+    --text-dim: #6B6157;
+    --text-faint: #938779;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  img, svg { max-width: 100%; }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px 16px 56px;
+    width: 100%;
+  }
+
+  header {
+    padding: 4px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #1A0F06;
+    background: linear-gradient(135deg, var(--main), var(--sub));
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--text);
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--text-brand); }
+  .period {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  .summary-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sub);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .summary-box .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-brand);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .summary-box p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--text);
+  }
+
+  .toc {
+    font-size: 12px;
+    color: var(--text-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .card.high {
+    border-left: 4px solid var(--main);
+    background: var(--bg-card2);
+  }
+  .card.mid {
+    border-left: 4px solid var(--border);
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .badge.high {
+    background: var(--main);
+    color: #1A0F06;
+  }
+  .badge.mid {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+  }
+  .badge.genre {
+    background: var(--accent);
+    color: #1A0F06;
+    border: none;
+  }
+  .date {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  .card h2 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .block {
+    margin-bottom: 12px;
+  }
+  .block:last-of-type {
+    margin-bottom: 14px;
+  }
+  .block .h {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-brand);
+    margin: 0 0 5px;
+    letter-spacing: 0.03em;
+  }
+  .card.mid .block .h {
+    color: var(--text-brand);
+  }
+  .block p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-dim);
+  }
+
+  .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--text-brand);
+    text-decoration: underline;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .source-link:active,
+  .source-link:hover {
+    color: var(--main);
+  }
+  .source-link .arrow {
+    flex-shrink: 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+  }
+  footer .archive {
+    margin-top: 14px;
+    text-align: left;
+  }
+  footer .archive p {
+    margin: 0 0 6px;
+    color: var(--text-faint);
+  }
+  footer .archive a {
+    color: var(--text-brand);
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 4px;
+  }
+  footer .archive a:hover { color: var(--main); }
+
+  @media (min-width: 480px) {
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">デイリートレンドレーダー ／ 第109回</span>
+    <h1>今日のトレンド調査<br><span class="accent">視聴維持率グラフ、4つの型で診断</span></h1>
+    <p class="period">全4件・動画の作り方3件／AIツール1件</p>
+  </header>
+
+  <div class="summary-box">
+    <span class="label">今日の一言まとめ</span>
+    <p>今日は動画の作り方系で3本、Claude Codeの仕様変更が1本。視聴維持率グラフの見方とBロールの入れすぎ注意、冒頭フックの3つの型は、どれも次のリール編集でそのまま試せる話やで。Claude Code側はサンドボックス実行がSSHやクラウドのログイン情報を勝手に読まんようになったから、VPSで自動化組んでる人は設定を一回見直しといた方がいい。</p>
+  </div>
+
+  <!-- 1: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-11-03</span>
+    </div>
+    <h2>視聴維持率グラフ、4つの型で診断</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>Reel編集ツールを提供するCreatorFlowのブログ記事。Instagramの視聴維持率グラフ（＝リールの各秒で何%の人がまだ見ているかを示すグラフ）の読み方を解説したもので、グラフの形を4つ（冒頭での急落、一定の緩やかな下降、中盤の落ち込み、棚状の横ばい）に分け、それぞれの原因と対処法を表にまとめている。最初に価値のある情報が来る秒数を特定し、そこまでの不要な部分を削るという手順も示されている。新しい編集を試す際は、非フォロワーに先に表示される「Trial Reels」機能で約24時間後にスキップ率などを比べ、一度に変えるのは1点だけにするという検証方法も紹介されている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女が投稿したリールの視聴維持率グラフを開き、この4つの型のどれに当たるかを確認して、表の対処法に沿って直近の編集を見直せる。次回の投稿では、冒頭の価値提供が来る秒数をグラフで確認してそこまでの間を削り、Trial Reelsで一点だけ変えた版を試す、という手順もそのまま使える。</p>
+    </div>
+    <a class="source-link" href="https://creatorflow.so/blog/instagram-reels-retention-graph/" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> creatorflow.so/blog/instagram-reels-retention-graph
+    </a>
+  </div>
+
+  <!-- 2: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2025-11-11</span>
+    </div>
+    <h2>リールの冒頭フック、3つの型</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>動画編集AIツールを提供するOpusClipのブログ記事。Facebookリールの冒頭フック（＝視聴を続けさせるための最初の数秒の作り）を3つの型に整理している。①常識と逆のことを言う「パターン・インタラプト」、②成果は見せるが方法は隠す「カリオシティ・ギャップ（＝好奇心の空白）」、③常識に反する主張にすぐ証拠を添える「大胆な主張」。フック作成の6ステップ（価値の明確化→型の選択→3案作成→「So what」テスト→冒頭への強調→映像との組み合わせ）と、視聴維持率40%未満は失敗・60%以上は成功という判断基準も示されている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>漫画リールの冒頭1〜2文を考えるとき、この3つの型に当てて3案作り、「So what」テストで一番刺さる1案を選ぶという手順がそのまま使える。公開後は視聴維持率が40%を切っていないかを目安にチェックできる。</p>
+    </div>
+    <a class="source-link" href="https://www.opus.pro/blog/facebook-reels-hook-formulas" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> opus.pro/blog/facebook-reels-hook-formulas
+    </a>
+  </div>
+
+  <!-- 3: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2025-11-17</span>
+    </div>
+    <h2>Bロールは40%が伸びる目安</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>同じくOpusClipのブログ記事。同じ台本・音声・構成の8分動画を、Bロール（＝本編とは別に挿入する補足映像）なし・全体の約40%・約70%の3パターンで用意し、2週間ずつ間隔を空けて同じチャンネルに公開して比べた自社検証。平均視聴時間はBロールなしが5分18秒（完走率66.25%）、約40%が6分42秒（完走率83.75%）、約70%が5分54秒（完走率73.75%）となり、約40%のときに最も視聴時間が伸びたとしている。1本ずつの検証で統計的な裏付けは示されていない点には注意。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>漫画リールの画面構成でカットや別アングル・イメージ映像を使う割合を、この検証結果に近い約40%を目安に組み立て直せる。入れすぎ（約70%）は完走率が下がる方向に出たという結果も、「Bロールを増やしすぎない」基準として次の編集で使える。</p>
+    </div>
+    <a class="source-link" href="https://www.opus.pro/blog/does-b-roll-increase-watch-time" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> opus.pro/blog/does-b-roll-increase-watch-time
+    </a>
+  </div>
+
+  <!-- 4: B 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">B：AIツール</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-12-09</span>
+    </div>
+    <h2>サンドボックスのSSH読み込み制限</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>Claude Codeの更新（v2.1.341、2026年12月9日公開）で、サンドボックス化されたコマンドが、保存済みのSSHや各クラウドサービスのログイン情報をデフォルトで読めなくなった。読めるようにするには、設定で`sandbox.filesystem.allowRead`を使って個別に許可する必要がある。また同じ更新で、`/compact`・自動要約・`/rewind`が要約を直接書き込む形に変わり、処理が速くなった。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女がVPSやクラウド上でサンドボックス実行のClaude Codeを使っていて、SSHやクラウドの保存済みログイン情報を使う処理がこの更新後に止まる・失敗するようになったら、設定に`sandbox.filesystem.allowRead`の許可ルールを追加すれば直る、と分かる。</p>
+    </div>
+    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.341" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.341
+    </a>
+  </div>
+
+  <footer>
+    デイリートレンドレーダー 第109回<br>
+    2026年12月12日分
+  </footer>
+
+</div>
+</body>
+</html>

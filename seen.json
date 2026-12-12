@@ -1824,6 +1824,21 @@
       "url": "https://code.claude.com/docs/en/changelog#v2.1.341",
       "title": "サンドボックスのSSH読み込み制限",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://voxbooster.com/ja/blog/subtitle-reading-speed-characters-per-second-statistics-2026/",
+      "title": "テロップ表示時間、文字数×秒数の基準が判明",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.capcut.com/create/short-form-video-algorithm-changes-2026",
+      "title": "投稿前チェック、ミュート5秒テストが判明",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.345",
+      "title": "Claude Codeに「Auto memory」が追加",
+      "date": "2026-12-13"
     }
   ]
 }

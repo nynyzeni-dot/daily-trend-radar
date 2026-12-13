@@ -1839,6 +1839,26 @@
       "url": "https://code.claude.com/docs/en/changelog#v2.1.345",
       "title": "Claude Codeに「Auto memory」が追加",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://graphed.com/blog/how-to-analyze-why-an-instagram-reel-went-viral",
+      "title": "インサイトのPlaysとReachの差で「見返され度」が判明",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://graphed.com/blog/how-to-analyze-instagram-reel-editing-techniques",
+      "title": "バズった動画の見返し方、5段階の手順が判明",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://postigniter.com/blog/high-performance-hooks-writing-scroll-stopping-intros-for-short-form-video",
+      "title": "冒頭フック、「矛盾」から入る型が判明",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.346",
+      "title": "Claude Code、Linuxサンドボックスの挙動が変更に",
+      "date": "2026-12-14"
     }
   ]
 }

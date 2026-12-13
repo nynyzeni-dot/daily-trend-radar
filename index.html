@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>デイリートレンド調査レポート 第110回｜2026.12.13</title>
+<title>デイリートレンド調査レポート 第111回｜2026.12.14</title>
 <style>
   :root {
     --main: #D4722A;
@@ -234,14 +234,14 @@
 <div class="wrap">
 
   <header>
-    <span class="kicker">デイリートレンドレーダー ／ 第110回</span>
-    <h1>今日のトレンド調査<br><span class="accent">テロップ表示時間、文字数×秒数の基準が判明</span></h1>
-    <p class="period">全3件・動画の作り方2件／AIツール1件</p>
+    <span class="kicker">デイリートレンドレーダー ／ 第111回</span>
+    <h1>今日のトレンド調査<br><span class="accent">インサイトのPlaysとReachの差で「見返され度」が判明</span></h1>
+    <p class="period">全4件・動画の作り方3件／AIツール1件</p>
   </header>
 
   <div class="summary-box">
     <span class="label">今日の一言まとめ</span>
-    <p>今日は声なし動画のテロップ表示時間を文字数から逆算できる基準と、投稿前のミュートチェックのやり方が拾えた日やな。漫画リールの字幕タイミングにそのまま当てはめられるで。Claude Code側はAuto memoryで「いつもの指示」を一回覚えさせたら次から確認なしで走ってくれるようになったから、VPSで自動化組んでる人は使い道あるはず。</p>
+    <p>今日は自分の投稿を後から読み解く系のネタが続いた日やな。インサイトのPlaysとReachを比べたら「見返されてる」のが数字で分かるし、バズった動画も5段階で見返したら効果音を一発挟むような手口まで言葉で拾えるで。Claude CodeはVPSでスケジュール実行してる人向けにLinuxサンドボックスの挙動が変わったから、独自のbwrap入れてる人は要チェックや。</p>
   </div>
 
   <!-- 1: A 高 -->
@@ -249,69 +249,91 @@
     <div class="badge-row">
       <span class="badge genre">A：動画の作り方</span>
       <span class="badge high">重要度：高</span>
-      <span class="date">公開2026-11-14</span>
+      <span class="date">公開2025-12-21</span>
     </div>
-    <h2>テロップ表示時間、文字数×秒数の基準が判明</h2>
+    <h2>インサイトのPlaysとReachの差で「見返され度」が判明</h2>
     <div class="block">
       <p class="h">何があったか</p>
-      <p>字幕ツールを提供するVoxBoosterのブログ記事。Netflixの日本語字幕制作ガイド（Netflix Japanese Timed Text Style Guide）に基づき、字幕の読みやすさの基準を数値でまとめている。大人向け番組の日本語字幕は最大4文字/秒（英語に認められる20文字/秒の5分の1）。1行の最大文字数は横書き13文字・縦書き11文字で、最大2行まで。字幕1つの最小表示時間は24fpsで20フレーム（約5/6秒）、最大表示時間は7秒とされている。</p>
+      <p>リール分析ツールを提供するGraphedのブログ記事。Instagramのリールのインサイト（＝投稿ごとの再生データ画面）は、プロフィールでそのリールを開き、三点メニュー（…）をタップして「View Insights」を選ぶと見られる。そこに出る「Plays」（再生が開始された回数の合計）と「Reach」（少なくとも1回見たユニークアカウント数）を比べ、Playsがリーチを大幅に上回っていれば、同じ人が繰り返し見返している強いシグナルで、アルゴリズム的にも大きなプラスだと説明している。良かった要素について仮説を立て、その部分だけ変えた新しいリールを1〜3本作って試す、という検証の進め方も紹介されている。</p>
     </div>
     <div class="block">
       <p class="h">明日から試せること</p>
-      <p>彼女の漫画リールは声が入らず文字を読ませる作りなので、テロップの文字数を4文字/秒で割って必要な表示時間を逆算し、1行13文字以内・最大2行に収まっているか、1つのテロップが5/6秒未満や7秒を超えていないかを次の編集で見直せる。</p>
+      <p>彼女が漫画リールを投稿した後、三点メニューから「View Insights」を開いてPlaysとReachの数字を比べ、Playsが大きく上回っていたら「見返されている」回だと判断できる。良かった回の要素について仮説を立て、その部分だけ変えた新しいリールを1〜3本作って次の投稿で試せる。</p>
     </div>
-    <a class="source-link" href="https://voxbooster.com/ja/blog/subtitle-reading-speed-characters-per-second-statistics-2026/" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> voxbooster.com/ja/blog/subtitle-reading-speed-characters-per-second-statistics-2026
+    <a class="source-link" href="https://graphed.com/blog/how-to-analyze-why-an-instagram-reel-went-viral" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> graphed.com/blog/how-to-analyze-why-an-instagram-reel-went-viral
     </a>
   </div>
 
-  <!-- 2: A 中 -->
+  <!-- 2: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2025-12-21</span>
+    </div>
+    <h2>バズった動画の見返し方、5段階の手順が判明</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>同じくGraphedのブログ記事。バズった動画の編集を自分で分析するための手順を「①普通に1回見る→②音声を消してもう1回見る→③音声だけを聞く→④通しで見てつながりを確認する→⑤気づいたことを記録する」の5段階に分けて紹介している。手口の例として、動きの途中で衣装などを切り替えてカットを目立たなくする「matching on action」、カメラを素早く振ってフレームをぼかしカットを隠す「whip pan」、1つのクリップ内で再生速度を変える「speed ramping」、場面が切り替わる直前に効果音を入れる「whoosh」などが挙げられている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女が気になるバズってる動画を見つけたとき、この5段階（普通に見る→音声を消して見る→音声だけ聞く→通しで見る→記録する）で見返せば、漫画リールの場面転換に使えそうな「カットの直前に効果音を一つ挟む」ような手口を、感覚やなく手順立てて拾い出せるようになる。</p>
+    </div>
+    <a class="source-link" href="https://graphed.com/blog/how-to-analyze-instagram-reel-editing-techniques" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> graphed.com/blog/how-to-analyze-instagram-reel-editing-techniques
+    </a>
+  </div>
+
+  <!-- 3: A 中 -->
   <div class="card mid">
     <div class="badge-row">
       <span class="badge genre">A：動画の作り方</span>
       <span class="badge mid">重要度：中</span>
-      <span class="date">公開2026-06-12</span>
+      <span class="date">公開2026-02-09</span>
     </div>
-    <h2>投稿前チェック、ミュート5秒テストが判明</h2>
+    <h2>冒頭フック、「矛盾」から入る型が判明</h2>
     <div class="block">
       <p class="h">何があったか</p>
-      <p>動画編集ツールを提供するCapCutのブログ記事。短尺動画の検証手順をまとめたもので、公開前には音声をミュートして最初の5秒だけ見て、何の動画か伝わるかを確認するという。検証は1本ずつでなく、形式ごとにグループ分けして比較する（例：話者の顔から始まる動画10本とデモから始まる動画10本を比べる）。指標は3秒時点の維持率・完了率・保存数。編集例として、45秒の口頭説明動画を28秒に詰め、字幕を入れ、気が散る背景を差し替えるという手順も紹介されている。</p>
+      <p>マーケティングツールを提供するPostigniterのブログ記事。ショート動画の冒頭フックを7つの型に整理していて、その一つ「Contradiction Hook」は、世間の思い込みと逆のことを最初に言って認知的不協和を作り、視聴者に「なぜ？」と答えを知りたくさせる型。記事は教育・チュートリアル系の動画に向くとしていて、「I doubled views by breaking this rule.」のような具体的な数字を入れた言い回しが説得力を増すとしている。</p>
     </div>
     <div class="block">
       <p class="h">明日から試せること</p>
-      <p>彼女が漫画リールを投稿する前に、音を消して最初の5秒だけ見て内容が伝わるか確認するチェックと、過去の投稿を冒頭の型ごとにグループ分けして3秒時点の維持率を比べる検証法を、次回の投稿からそのまま試せる。</p>
+      <p>彼女の漫画リールは教育・チュートリアル寄りの内容なので、最初のコマのテロップを「普通はこうやと思われてるけど、実は逆」という形の一文にし、そこに具体的な数字を一つ入れてみる、という形で次の投稿から試せる。</p>
     </div>
-    <a class="source-link" href="https://www.capcut.com/create/short-form-video-algorithm-changes-2026" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> capcut.com/create/short-form-video-algorithm-changes-2026
+    <a class="source-link" href="https://postigniter.com/blog/high-performance-hooks-writing-scroll-stopping-intros-for-short-form-video" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> postigniter.com/blog/high-performance-hooks-writing-scroll-stopping-intros-for-short-form-video
     </a>
   </div>
 
-  <!-- 3: B 高 -->
+  <!-- 4: B 高 -->
   <div class="card high">
     <div class="badge-row">
       <span class="badge genre">B：AIツール</span>
       <span class="badge high">重要度：高</span>
-      <span class="date">公開2026-12-10</span>
+      <span class="date">公開2026-12-11</span>
     </div>
-    <h2>Claude Codeに「Auto memory」が追加</h2>
+    <h2>Claude Code、Linuxサンドボックスの挙動が変更に</h2>
     <div class="block">
       <p class="h">何があったか</p>
-      <p>Claude Codeの更新（v2.1.345、2026年12月10日公開）で、「Auto memory」という機能が追加された。「コミットしたら必ずpushして」のような、本人が一度覚えさせた決まった指示（standing instruction）を、次回以降は毎回確認を求めずにClaudeが自動で実行できるようになった。</p>
+      <p>Claude Codeの更新（v2.1.346、2026年12月11日公開）で、Linux環境のサンドボックスの挙動が変わった（破壊的変更）。これまではPATH上で手前にある別バージョンの`bwrap`・`socat`が使われることがあったが、今後は常にシステム側の`bwrap`・`socat`が優先して起動する。別のものを使いたい場合は、管理者向け設定の`sandbox.bwrapPath`・`sandbox.socatPath`で指定する。あわせて、Auto modeが`PreToolUse`・`PermissionRequest`フックが実行するスクリプトをClaudeが書き換えた内容も確認するようになった。</p>
     </div>
     <div class="block">
       <p class="h">明日から試せること</p>
-      <p>彼女がVPS上でClaude Codeのスケジュール実行を組んでいて、毎回同じ確認が入る決まった手順があれば、一度「次からは確認せずにやって」と覚えさせておくことで、次回以降は確認待ちで止まらずに最後まで実行できるようになると分かる。</p>
+      <p>彼女がVPS（Linux）でClaude Codeのスケジュール実行を組んでいるなら、PATH上に独自の`bwrap`や`socat`を入れていないか確認し、入れていた場合は今回からシステム側が優先されるようになった点を踏まえて動作を見直せる。フックスクリプトを使っている場合は、Claudeがそのスクリプトを書き換えた時にAuto modeが確認を挟むようになった点も踏まえられる。</p>
     </div>
-    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.345" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.345
+    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.346" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.346
     </a>
   </div>
 
   <footer>
-    デイリートレンドレーダー 第110回<br>
-    2026年12月13日分
+    デイリートレンドレーダー 第111回<br>
+    2026年12月14日分
     <div class="archive">
       <p>過去回一覧</p>
+      <a href="days/2026-12-14.html">2026-12-14（第111回）</a>
       <a href="days/2026-12-13.html">2026-12-13（第110回）</a>
       <a href="days/2026-12-12.html">2026-12-12（第109回）</a>
       <a href="days/2026-12-10.html">2026-12-10（第108回）</a>

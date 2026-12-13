@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-13",
-  "count": 3,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-13.html",
+  "date": "2026-12-14",
+  "count": 4,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-14.html",
   "items": [
-    {"title": "テロップ表示時間、文字数×秒数の基準が判明", "why": "声なしの漫画リールのテロップ表示時間を、文字数÷4文字/秒で逆算し、1行13文字以内・最大2行、5/6秒〜7秒の範囲に収め直せる", "url": "https://voxbooster.com/ja/blog/subtitle-reading-speed-characters-per-second-statistics-2026/"},
-    {"title": "投稿前チェック、ミュート5秒テストが判明", "why": "漫画リールを投稿する前に、音を消して最初の5秒だけ見て内容が伝わるか確認し、冒頭の型ごとにグループ分けして3秒維持率を比べられる", "url": "https://www.capcut.com/create/short-form-video-algorithm-changes-2026"},
-    {"title": "Claude Codeに「Auto memory」が追加", "why": "VPSのClaude Codeスケジュール実行で、毎回同じ確認が入る決まった手順を一度覚えさせれば、次から確認待ちで止まらずに最後まで実行できる", "url": "https://code.claude.com/docs/en/changelog#v2.1.345"}
+    {"title": "インサイトのPlaysとReachの差で「見返され度」が判明", "why": "投稿後にView InsightsでPlaysとReachを比べ、Playsが大きく上回っていたら見返されている回だと判断し、次は要素を変えた新作を1〜3本試せる", "url": "https://graphed.com/blog/how-to-analyze-why-an-instagram-reel-went-viral"},
+    {"title": "バズった動画の見返し方、5段階の手順が判明", "why": "気になるバズり動画を音あり→音なし→音だけ→通し→記録の5段階で見返し、漫画リールの場面転換に使える効果音の手口を手順立てて拾える", "url": "https://graphed.com/blog/how-to-analyze-instagram-reel-editing-techniques"},
+    {"title": "冒頭フック、「矛盾」から入る型が判明", "why": "最初のコマのテロップを「普通はこうやと思われてるけど実は逆」という一文にし、具体的な数字を一つ入れて次の投稿から試せる", "url": "https://postigniter.com/blog/high-performance-hooks-writing-scroll-stopping-intros-for-short-form-video"},
+    {"title": "Claude Code、Linuxサンドボックスの挙動が変更に", "why": "VPSでPATH上に独自のbwrap・socatを入れていないか確認し、入れていればシステム側が優先されるようになった点を踏まえて動作を見直せる", "url": "https://code.claude.com/docs/en/changelog#v2.1.346"}
   ]
 }

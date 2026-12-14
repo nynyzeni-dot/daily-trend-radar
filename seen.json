@@ -1859,6 +1859,21 @@
       "url": "https://code.claude.com/docs/en/changelog#v2.1.346",
       "title": "Claude Code、Linuxサンドボックスの挙動が変更に",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://llamagen.ai/ja/guides/comic-story-pacing",
+      "title": "漫画コマ割り、間を作る具体的な型が判明",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://sozai.app/transcript/edit-premium-instagram-reels-claude/",
+      "title": "Claude Codeに自分のリールを分析させる手口",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://skysnail.io/blog/instagram-reel-cover-design-2026",
+      "title": "リールのカバー画像、安全域と文字数の基準が判明",
+      "date": "2026-12-15"
     }
   ]
 }

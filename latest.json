@@ -1,10 +1,9 @@
 {
-  "date": "2026-12-15",
-  "count": 3,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-15.html",
+  "date": "2026-12-16",
+  "count": 2,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-16.html",
   "items": [
-    {"title": "漫画コマ割り、間を作る具体的な型が判明", "why": "コマを組むとき「導入→圧力→反応→報酬」の4段階や、きっかけ直後に無言の反応コマを1コマ挟む型を次の回の作画から試せる", "url": "https://llamagen.ai/ja/guides/comic-story-pacing"},
-    {"title": "Claude Codeに自分のリールを分析させる手口", "why": "反応が良かった回の動画や画像をClaude Codeにアップロードし、テキストの出し方・配置の傾向をルールブックとしてまとめさせ、次の構成案を作らせられる", "url": "https://sozai.app/transcript/edit-premium-instagram-reels-claude/"},
-    {"title": "リールのカバー画像、安全域と文字数の基準が判明", "why": "文字を中央1080×1350pxの範囲に収め、サイズ60px以上・3〜7語に抑えれば、プロフィールグリッドでの見切れを防げる", "url": "https://skysnail.io/blog/instagram-reel-cover-design-2026"}
+    {"title": "漫画のコマ間余白、ミリ単位の目安が判明", "why": "コマ間の余白を縦5mm・横3mm、コマ枠線0.5〜1mm・吹き出し枠線0.3mm程度の基準で見直せる", "url": "https://manga.jpn.org/yohakunotorikatagakawarukanzengaido.html"},
+    {"title": "Claude Code、rmの許可ルールがxargs経由で効かなくなる変更", "why": "Bash(rm *)のような許可ルールをxargs経由のコマンドに頼っている箇所は、今回から効かなくなった点を踏まえて設定を見直せる", "url": "https://code.claude.com/docs/en/changelog#v2.1.347"}
   ]
 }

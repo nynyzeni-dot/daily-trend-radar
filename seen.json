@@ -1874,6 +1874,16 @@
       "url": "https://skysnail.io/blog/instagram-reel-cover-design-2026",
       "title": "リールのカバー画像、安全域と文字数の基準が判明",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://manga.jpn.org/yohakunotorikatagakawarukanzengaido.html",
+      "title": "漫画のコマ間余白、ミリ単位の目安が判明",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.347",
+      "title": "Claude Code、rmの許可ルールがxargs経由で効かなくなる変更",
+      "date": "2026-12-16"
     }
   ]
 }

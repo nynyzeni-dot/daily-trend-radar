@@ -1,9 +1,10 @@
 {
-  "date": "2026-12-16",
-  "count": 2,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-16.html",
+  "date": "2026-12-17",
+  "count": 3,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-17.html",
   "items": [
-    {"title": "漫画のコマ間余白、ミリ単位の目安が判明", "why": "コマ間の余白を縦5mm・横3mm、コマ枠線0.5〜1mm・吹き出し枠線0.3mm程度の基準で見直せる", "url": "https://manga.jpn.org/yohakunotorikatagakawarukanzengaido.html"},
-    {"title": "Claude Code、rmの許可ルールがxargs経由で効かなくなる変更", "why": "Bash(rm *)のような許可ルールをxargs経由のコマンドに頼っている箇所は、今回から効かなくなった点を踏まえて設定を見直せる", "url": "https://code.claude.com/docs/en/changelog#v2.1.347"}
+    {"title": "漫画のコマ割り案、比較は4ステップで判定", "why": "コマ割り案を小さな箱で描いて新しく加わる情報を書き出し、情報の無いコマを削る4ステップの比較手順と、公開前の5項目チェックが使える", "url": "https://llamagen.ai/ja/guides/manga-storyboard-workflow"},
+    {"title": "冒頭フック、すぐ使えるテンプレ20選が公開", "why": "漫画リールの冒頭1〜2文を、素材に合う型（結論先出し・否定からの逆説など）のテンプレ文にそのまま当てはめて作れる", "url": "https://bloomeria.jp/blog/short-video-hook-templates-2026"},
+    {"title": "Claude Code、xargs経由でも許可ルールが効くよう改善", "why": "前日の変更でxargs経由のrm許可ルールが効かず確認待ちで止まっていた箇所が、今回の更新で直接実行されるようになった可能性がある", "url": "https://code.claude.com/docs/en/changelog#v2.1.348"}
   ]
 }

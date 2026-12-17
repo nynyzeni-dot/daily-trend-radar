@@ -1899,6 +1899,26 @@
       "url": "https://code.claude.com/docs/en/changelog#v2.1.348",
       "title": "Claude Code、xargs経由でも許可ルールが効くよう改善",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://llamagen.ai/ja/guides/manga-script-to-panels",
+      "title": "漫画の台本からコマへ、手順とプロンプト型が判明",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://sfxengine.com/blog/sound-design-tips-for-video-editors",
+      "title": "音の編集、EQ・コンプレッサーに具体的な数値基準",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://llamagen.ai/ja/blogs/fix-consistency",
+      "title": "AI漫画の崩れ直し、直す順番が判明",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.349",
+      "title": "Claude Code、ネット許可とsleepの挙動が改善",
+      "date": "2026-12-18"
     }
   ]
 }

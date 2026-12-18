@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-18",
-  "count": 4,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-18.html",
+  "date": "2026-12-19",
+  "count": 2,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-19.html",
   "items": [
-    {"title": "漫画の台本からコマへ、手順とプロンプト型が判明", "why": "台本からコマを作るプロンプトの型（読み順・場所・人物の外見・小道具・構図・セリフを順に指定）をそのまま使え、構図に迷ったら28mm・50mm・85mm相当の目安も使える", "url": "https://llamagen.ai/ja/guides/manga-script-to-panels"},
-    {"title": "音の編集、EQ・コンプレッサーに具体的な数値基準", "why": "効果音のクロスフェードを100〜500ms、コンプレッサーを比率4:1・アタック10〜50msから試すなど、記事の数値をそのまま音編集の出発点にできる", "url": "https://sfxengine.com/blog/sound-design-tips-for-video-editors"},
-    {"title": "AI漫画の崩れ直し、直す順番が判明", "why": "AI漫画のキャラクターが崩れた1コマを、顔→衣装→場所→アクション→スタイル→吹き出しスペース→最終調整の順番で直せる", "url": "https://llamagen.ai/ja/blogs/fix-consistency"},
-    {"title": "Claude Code、ネット許可とsleepの挙動が改善", "why": "VPS上のClaude Code自動実行で、ネット許可待ちや長いsleepでの詰まりが、Ctrl+X操作やバックグラウンド実行の改善で解消される可能性がある", "url": "https://code.claude.com/docs/en/changelog#v2.1.349"}
+    {"title": "バズる動画の冒頭3秒、8つの型が判明", "why": "漫画リールの冒頭、最初の0.5秒で大きく高コントラストな文字を出し、カットも自然に切れるところより0.3秒早めに切れる", "url": "https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026"},
+    {"title": "テロップ配置、1350万本分析で基準判明", "why": "漫画リールの字幕を1〜2語ずつ画面下部15%より上に置き、白文字に濃い輪郭の高コントラストにできる。ファイルの3-2-1バックアップも使える", "url": "https://www.opus.pro/blog/video-editing-tips"}
   ]
 }

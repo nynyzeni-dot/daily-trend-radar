@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>デイリートレンド調査レポート 第115回｜2026.12.18</title>
+<title>デイリートレンド調査レポート 第116回｜2026.12.19</title>
 <style>
   :root {
     --main: #D4722A;
@@ -234,14 +234,14 @@
 <div class="wrap">
 
   <header>
-    <span class="kicker">デイリートレンドレーダー ／ 第115回</span>
-    <h1>今日のトレンド調査<br><span class="accent">漫画の台本からコマへ、手順とプロンプト型が判明</span></h1>
-    <p class="period">全4件・動画の作り方3件／AIツール1件</p>
+    <span class="kicker">デイリートレンドレーダー ／ 第116回</span>
+    <h1>今日のトレンド調査<br><span class="accent">バズる動画の冒頭3秒、8つの型が判明</span></h1>
+    <p class="period">全2件・動画の作り方2件／AIツール0件</p>
   </header>
 
   <div class="summary-box">
     <span class="label">今日の一言まとめ</span>
-    <p>今日は漫画制作と音編集、どっちも「手を動かす」系のネタが拾えた日やな。台本からコマを作るプロンプトの型と、音のEQ・コンプレッサーの具体的な数値はどっちも次の編集からそのまま当てはめられるで。Claude Code側はサンドボックスのネット許可がキー操作一発で済むようになって、長いsleepもブロックされんようになったから、VPSで自動化組んでる人は地味に助かるはずや。</p>
+    <p>今日は新しいツールのネタやのうて、字幕とカットの「基準」が数字で出てきた日やったな。字幕は8割の動画で使われとって画面下15%を避けて1〜2語ずつ出す、ってとこは漫画リールにそのまま使えるで。カットも自然に切れる手前で0.3秒早めに切る、くらいの感覚で次の編集から試してみてーな。</p>
   </div>
 
   <!-- 1: A 高 -->
@@ -249,90 +249,49 @@
     <div class="badge-row">
       <span class="badge genre">A：動画の作り方</span>
       <span class="badge high">重要度：高</span>
-      <span class="date">公開2026-10-25</span>
+      <span class="date">公開2026-05-12</span>
     </div>
-    <h2>漫画の台本からコマへ、手順とプロンプト型が判明</h2>
+    <h2>バズる動画の冒頭3秒、8つの型が判明</h2>
     <div class="block">
       <p class="h">何があったか</p>
-      <p>AIコミック制作ツールLlamaGenのガイド記事（2026年10月25日公開）。漫画の台本からコマを作る手順を、見て確認できる目的を一つ決める→人物や小道具の設定を先に書き出す→コマごとに展開を一つ割り当てる→読み順を番号で示す→セリフは別管理にして校正しやすくする、という流れで紹介している。4コマ用のプロンプト例がコードブロックで公開されており、雨の駅で架空の人物がノートを返す場面を例に、読み順・場所・人物の外見・小道具・各コマの構図とセリフを順番に指定する書き方を示す。構図に迷ったときの目安として28mm・50mm・85mm相当のレンズ換算も使われている（実際のレンズを再現するものではなく構図の目安と明記）。</p>
+      <p>動画編集AIツール「OpusClip」のブログ記事（2026年5月12日公開）。TikTokで拡散した34,635本の動画をOpusClipの採点エンジンで分析し、最初の3秒に共通する8つの型をまとめている。最初のフレームに最も具体的な場面を映す、感情を1つに絞る、最初の1秒で動き（カメラ・被写体・グラフィック）を入れる、数字や固有名詞など具体的な要素を最初の3秒に前出しする、続きが気になる「約束」を作る、字幕を最初の0.5秒で大きく高コントラストに出す（無音で再生される割合が約40%とされる）、自然に切れるところより0.3秒早くカットする、最初の0.5秒で音質を整える（声のピークを-6〜-3dBに、BGMがあれば200msのフェードインを入れる）、という8項目。</p>
     </div>
     <div class="block">
       <p class="h">明日から試せること</p>
-      <p>彼女が漫画リールのコマを作るとき、このプロンプトの型（読み順・場所・人物の外見・小道具・構図・セリフを順に指定し、セリフは別管理で校正する）をそのまま使い、構図に迷ったら28mm・50mm・85mm相当の目安を当てはめて試せる。</p>
+      <p>彼女の漫画リールの冒頭で、最初の0.5秒に大きく高コントラストな文字を出す、カットも自然に切れるところより0.3秒早めに切る、という2つをそのまま次の編集から試せる。</p>
     </div>
-    <a class="source-link" href="https://llamagen.ai/ja/guides/manga-script-to-panels" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> llamagen.ai/ja/guides/manga-script-to-panels
+    <a class="source-link" href="https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> opus.pro/blog/viral-tiktoks-first-3-seconds-2026
     </a>
   </div>
 
-  <!-- 2: A 高 -->
-  <div class="card high">
-    <div class="badge-row">
-      <span class="badge genre">A：動画の作り方</span>
-      <span class="badge high">重要度：高</span>
-      <span class="date">公開2026-01-10</span>
-    </div>
-    <h2>音の編集、EQ・コンプレッサーに具体的な数値基準</h2>
-    <div class="block">
-      <p class="h">何があったか</p>
-      <p>音響効果を手がけるSFX Engineのブログ記事（2026年1月10日公開）。動画の音作りについて、EQ・クロスフェード・コンプレッサー・リバーブ・Haas効果（左右にずらして広がりを出す技法）の数値基準をまとめている。台詞は主に2〜5kHzに存在するとし、非低音域の音には80〜100Hzのハイパスフィルターを、20〜100Hzの低域で緊張感を、4kHz以上の高域で危機感を出す例を挙げる。効果音のクロスフェードは100〜500ms、アンビエンスや音楽はより長いフェードを推奨。コンプレッサーは比率4:1・アタック10〜50msから、リバーブは狭い空間でディケイ0.5〜1秒・広い空間で2〜4秒以上、プリディレイ20〜80msを目安とする。Haas効果は5〜30msのディレイを使うとし、重要な場面の前に1〜3秒の無音（「ブレス」）を入れる例も紹介している。</p>
-    </div>
-    <div class="block">
-      <p class="h">明日から試せること</p>
-      <p>彼女の漫画リールの音編集で、効果音の切り替えを100〜500ms・アンビエンスやBGMはより長めのクロスフェードにする、コンプレッサーを比率4:1・アタック10〜50msから試す、というようにこの記事の数値をそのまま編集の出発点にできる。山場の直前に1〜3秒の無音（ブレス）を挟む、という使い方も次の編集からそのまま試せる。</p>
-    </div>
-    <a class="source-link" href="https://sfxengine.com/blog/sound-design-tips-for-video-editors" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> sfxengine.com/blog/sound-design-tips-for-video-editors
-    </a>
-  </div>
-
-  <!-- 3: A 中 -->
+  <!-- 2: A 中 -->
   <div class="card mid">
     <div class="badge-row">
       <span class="badge genre">A：動画の作り方</span>
       <span class="badge mid">重要度：中</span>
-      <span class="date">公開2026-07-11</span>
+      <span class="date">公開2026-06-03</span>
     </div>
-    <h2>AI漫画の崩れ直し、直す順番が判明</h2>
+    <h2>テロップ配置、1350万本分析で基準判明</h2>
     <div class="block">
       <p class="h">何があったか</p>
-      <p>AIコミック制作ツールLlamaGenのブログ記事（2026年7月11日公開）。AI漫画でキャラクターが崩れたコマの直し方を、顔→衣装→場所→アクション→スタイル→吹き出しスペース→最終調整、の順番で直す手順としてまとめている。髪型・髪飾り・衣装・小物など「絶対に変えない」要素を列挙したアンカーリストを作って修正のたびに使う方法、ページ全体ではなく特定のコマだけを顔・衣装・背景・順序で別々に直す方法、線画・影・配色・光の雰囲気を短くまとめた「スタイルバイブル」を全ページで使い回す方法を紹介。セリフはページが安定するまで生成画像内に描かせず後回しにするとしている。1コマだけを直す具体的なプロンプト例（顔・衣装・スタイル・背景それぞれ用）も掲載されている。</p>
+      <p>動画編集AIツール「OpusClip」のブログ記事（2026年6月3日公開、12月10日更新）。1350万本の動画クリップを解析し、再生数が伸びている動画が実際に使っている編集要素をまとめている。字幕は分析対象の80.2%で使われ、そのうち78.6%が単語ごとに表示される「アニメーション字幕」。字幕は1〜2語ずつ区切り、画面下部の約15%はプラットフォームのUI（ユーザー名やボタンなど）に隠れるためその上に置く、白文字に濃い輪郭か半透明の背景帯で高コントラストにする、全文を大文字にせず強調したい1〜2語だけ大文字にする、自動生成の字幕は同音異義語や固有名詞を誤変換しやすいため30秒ほどで校正する、とまとめている。ファイル管理では「3-2-1ルール」（3つのコピー・2種類の媒体・1つは別の場所に保管）も挙げている。</p>
     </div>
     <div class="block">
       <p class="h">明日から試せること</p>
-      <p>彼女がAI漫画のキャラクターが崩れた1コマを直すとき、顔→衣装→場所→アクション→スタイル→吹き出しスペース→最終調整の順番で直す、という手順をそのまま使える。髪型・衣装・小物など「絶対に変えない」要素を先にリスト化しておけば、修正のたびにそのリストを見ながら直せる。セリフはページが安定するまで入れない、という後回しのやり方も次の作業からそのまま試せる。</p>
+      <p>彼女の漫画リールの字幕を1〜2語ずつ区切って画面下部15%より上に置き、白文字に濃い輪郭の高コントラストにする、全部を大文字にせず強調したい語だけ大文字にする、自動字幕は30秒で誤変換を確認する、というやり方を次の制作からそのまま試せる。ファイルの3-2-1バックアップ（3コピー・2媒体・1つは別の場所）も次の整理からすぐ使える。</p>
     </div>
-    <a class="source-link" href="https://llamagen.ai/ja/blogs/fix-consistency" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> llamagen.ai/ja/blogs/fix-consistency
-    </a>
-  </div>
-
-  <!-- 4: B 高 -->
-  <div class="card high">
-    <div class="badge-row">
-      <span class="badge genre">B：AIツール</span>
-      <span class="badge high">重要度：高</span>
-      <span class="date">公開2026-12-16</span>
-    </div>
-    <h2>Claude Code、ネット許可とsleepの挙動が改善</h2>
-    <div class="block">
-      <p class="h">何があったか</p>
-      <p>Claude Codeの更新（v2.1.349、2026年12月16日公開）。サンドボックスのネットワークアクセス許可の挙動が変わり、確認が必要な通信が発生すると即座に失敗してターン終了後にカードを表示するようになった。Ctrl+X Oでそのセッション中だけそのサイトを許可、Ctrl+X Yで常に許可、を選べる。また、長いsleepを含むコマンドが、これまでのようにブロックされず、実行してバックグラウンドに移行するよう改善された。あわせて、同時に動かせるサブエージェントの既定上限が20から64（メモリが4GB以下の環境では32）に引き上げられ、環境変数CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTSで調整できるようになった。</p>
-    </div>
-    <div class="block">
-      <p class="h">明日から試せること</p>
-      <p>彼女がVPS上でClaude Codeのスケジュール実行を組んでいて、ネットワークアクセスの確認待ちで止まることがあれば、今回からCtrl+X Oでその場だけ許可、Ctrl+X Yで常に許可、を選べるようになったと分かる。また自動化スクリプトの中で長いsleepを使っている箇所があれば、今後はブロックされずバックグラウンドで動くようになった可能性があると分かる。</p>
-    </div>
-    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.349" target="_blank" rel="noopener">
-      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.349
+    <a class="source-link" href="https://www.opus.pro/blog/video-editing-tips" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> opus.pro/blog/video-editing-tips
     </a>
   </div>
 
   <footer>
-    デイリートレンドレーダー 第115回<br>
-    2026年12月18日分
+    デイリートレンドレーダー 第116回<br>
+    2026年12月19日分
     <div class="archive">
       <p>過去回一覧</p>
+      <a href="days/2026-12-19.html">2026-12-19（第116回）</a>
       <a href="days/2026-12-18.html">2026-12-18（第115回）</a>
       <a href="days/2026-12-17.html">2026-12-17（第114回）</a>
       <a href="days/2026-12-16.html">2026-12-16（第113回）</a>

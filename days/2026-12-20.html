@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>デイリートレンド調査レポート 第117回｜2026.12.20</title>
+<style>
+  :root {
+    --main: #D4722A;
+    --sub: #C25F18;
+    --accent: #F5C28A;
+    --text-brand: #A85513;
+    --bg: #FDFAF5;
+    --bg-card: #FFFFFF;
+    --bg-card2: #F7F1E8;
+    --border: #E5DACB;
+    --text: #3A3229;
+    --text-dim: #6B6157;
+    --text-faint: #938779;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  img, svg { max-width: 100%; }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px 16px 56px;
+    width: 100%;
+  }
+
+  header {
+    padding: 4px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #1A0F06;
+    background: linear-gradient(135deg, var(--main), var(--sub));
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--text);
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--text-brand); }
+  .period {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  .summary-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sub);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .summary-box .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-brand);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .summary-box p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--text);
+  }
+
+  .toc {
+    font-size: 12px;
+    color: var(--text-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .card.high {
+    border-left: 4px solid var(--main);
+    background: var(--bg-card2);
+  }
+  .card.mid {
+    border-left: 4px solid var(--border);
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .badge.high {
+    background: var(--main);
+    color: #1A0F06;
+  }
+  .badge.mid {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+  }
+  .badge.genre {
+    background: var(--accent);
+    color: #1A0F06;
+    border: none;
+  }
+  .date {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  .card h2 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .block {
+    margin-bottom: 12px;
+  }
+  .block:last-of-type {
+    margin-bottom: 14px;
+  }
+  .block .h {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-brand);
+    margin: 0 0 5px;
+    letter-spacing: 0.03em;
+  }
+  .card.mid .block .h {
+    color: var(--text-brand);
+  }
+  .block p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-dim);
+  }
+
+  .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--text-brand);
+    text-decoration: underline;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .source-link:active,
+  .source-link:hover {
+    color: var(--main);
+  }
+  .source-link .arrow {
+    flex-shrink: 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+  }
+  footer .archive {
+    margin-top: 14px;
+    text-align: left;
+  }
+  footer .archive p {
+    margin: 0 0 6px;
+    color: var(--text-faint);
+  }
+  footer .archive a {
+    color: var(--text-brand);
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 4px;
+  }
+  footer .archive a:hover { color: var(--main); }
+
+  @media (min-width: 480px) {
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">デイリートレンドレーダー ／ 第117回</span>
+    <h1>今日のトレンド調査<br><span class="accent">動画の間延び、5秒ルールで判定</span></h1>
+    <p class="period">全4件・動画の作り方3件／AIツール1件</p>
+  </header>
+
+  <div class="summary-box">
+    <span class="label">今日の一言まとめ</span>
+    <p>今日は数字で判断できる基準がようけ拾えた日やな。間延びしてへんか5秒区切りでチェックする方法と、冒頭3秒をちゃんと数値で比べるA/Bテストの基準、どっちも次の投稿からそのまま使えるで。Claude Codeの方は、VPSで自動化組んどる人は「再帰的な削除」の扱いが変わったとこだけチェックしといてーな。</p>
+  </div>
+
+  <!-- 1: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2025-12-04</span>
+    </div>
+    <h2>動画の間延び、5秒ルールで判定</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>動画マーケティングサイトJoySpaceのブログ記事（2025年12月4日公開）。短尺動画で視聴者の注意を保つための「パターンインタラプト（変化による注意の立て直し）」の具体的な入れ方をまとめている。目安となる「5秒ルール」は、タイムライン上でカット・ズーム・テロップ・効果音のいずれも変化していない5秒間の区間を探し、そこに変化を1つ足すというもの。ジャンルによって間隔は異なり、BtoB向けの解説動画なら8〜10秒ごと、テンポの速いエンタメ系なら2〜3秒ごとが目安という。具体的な変化の手口として、顔をズームする「パンチイン」、関連映像を1〜2秒だけ差し込む「Bロール差し込み」、カメラアングルの切り替え、音に合わせて動くテキスト表示、効果音や場面転換時のグリッチ音、場所や文脈を変える「コンテキストスイッチ」、視聴者に直接語りかける「第四の壁を破る」演出の7つを挙げている。視聴者の85%は無音で再生しているため、これらの変化は音が無くても伝わる見た目の変化である必要があるとも述べている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女が漫画リールを編集するとき、通しで見てカット・ズーム・テロップ・効果音のどれも変化していない5秒間が無いかを確認し、見つかったらテキスト表示やコマのズームといった見た目の変化を1つ足す、という「5秒ルール」をそのまま次の編集チェックに使える。音無しでも伝わる見た目の変化を優先する、という基準も次の制作からすぐ使える。</p>
+    </div>
+    <a class="source-link" href="https://joyspace.ai/pattern-interrupt-reset-attention-span" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> joyspace.ai/pattern-interrupt-reset-attention-span
+    </a>
+  </div>
+
+  <!-- 2: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-11-05</span>
+    </div>
+    <h2>冒頭3秒の検証、具体的な数値基準が判明</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>マーケティング会社Terra Market Groupのブログ記事（2026年11月5日公開）。ショート動画の冒頭フック25種類の具体例と、その検証方法をまとめている。検証は、冒頭3秒だけが違う2パターンの動画を同じ条件で投稿し、48時間後に再生数ではなく平均視聴率で比較する。目安となる数値は、冒頭3秒の継続率が70%を超えているか、動画の50%地点での継続率が40%を下回っていないか（下回ると「約束と中身のズレ」のサインとされる）、完了率は30秒未満の動画で55%以上・60秒の動画で35%以上、再視聴率は15%を超えているか、の4つ。フック自体は、具体的な数字を最初に出す型や、キャプションに大文字の断定的な一文を出す「断定的なオンスクリーン主張」など、声を使わず文字だけでも成立する型も含めて25種類を挙げている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女が漫画リールの冒頭1コマを2パターン作ったとき、再生数だけで比べず、冒頭3秒の継続率が70%を超えているか・50%地点の継続率が40%を下回っていないかを基準に、同じ条件で48時間投稿して比べるというこの検証方法をそのまま使える。冒頭の文字も、具体的な数字から始める型や、大文字の断定的な一文を出す型を、声を使わない漫画リールにそのまま当てはめられる。</p>
+    </div>
+    <a class="source-link" href="https://www.terramarketgroup.com/blog/short-form-video-retention-hooks-2026-25-openers-and-testable-formulas" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> terramarketgroup.com/blog/short-form-video-retention-hooks-2026-25-openers-and-testable-formulas
+    </a>
+  </div>
+
+  <!-- 3: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-04-02</span>
+    </div>
+    <h2>短尺動画、冒頭2秒の型と60秒構成が判明</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>AI動画分析ツール「ClipSpeedAI」のブログ記事（2026年4月2日公開）。短尺動画およそ1万本をAI分析し、再生される動画に共通するパターンをまとめている。冒頭2秒には前置きなしで「反証可能な主張」「即座の緊張感」「視聴者への具体的な利益」の3要素を持つフックを置き、3〜45秒を本編、45〜60秒を着地点と次への誘導に充てる60秒構成を提案。本編中、話の転換・相槌・言い直しなど本題を進めない言い回し（架け橋ワード）が全体の12%を超えると視聴維持率が大きく落ちるとしている。あわせて、話者の顔が画面中央にあり続けるクリップはそうでないクリップより平均視聴時間が34%長い、という分析結果も載せている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女の漫画リールの冒頭セリフを、前置きなしで言い切りの主張・気になる引っかかり・見た人の得の3つを含む形に絞り、セリフ全体のうち話を進めていない相槌や言い直しが1割程度を超えないかを目安にチェックする、という基準をそのまま次の制作から試せる。</p>
+    </div>
+    <a class="source-link" href="https://dev.to/kyle_clipspeedai/the-science-of-viral-moments-what-ai-found-after-analyzing-10000-short-form-clips-861" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> dev.to/kyle_clipspeedai/the-science-of-viral-moments-what-ai-found-after-analyzing-10000-short-form-clips-861
+    </a>
+  </div>
+
+  <!-- 4: B 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">B：AIツール</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-12-17</span>
+    </div>
+    <h2>Claude Code、再帰的な削除を安全チェックで遮る変更</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>Claude Codeの更新（v2.1.352、2026年12月17日公開）。Auto modeが、安全チェックで引っかかった再帰的な削除（フォルダごと消すような操作）を、その操作を許可するask ruleが設定されていても一旦ブロックするようになった。ブロックされた操作はその場で許可し直すことができ、一度許可を出せば同じ操作の確認は再び開かれるとしている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女がVPS上でClaude Codeをスケジュール実行していて、ask ruleで再帰的な削除を許可する設定をしていた場合、今回からその設定があっても安全チェックに引っかかると一旦止まり、許可を出し直す一手間が増えた可能性があると分かる。</p>
+    </div>
+    <a class="source-link" href="https://code.claude.com/docs/en/changelog#v2.1.352" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> code.claude.com/docs/en/changelog#v2.1.352
+    </a>
+  </div>
+
+  <footer>
+    デイリートレンドレーダー 第117回<br>
+    2026年12月20日分
+    <div class="archive">
+      <p>過去回一覧</p>
+      <a href="../index.html">最新回へ戻る</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

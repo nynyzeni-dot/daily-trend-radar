@@ -1,9 +1,11 @@
 {
-  "date": "2026-12-19",
-  "count": 2,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-19.html",
+  "date": "2026-12-20",
+  "count": 4,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-20.html",
   "items": [
-    {"title": "バズる動画の冒頭3秒、8つの型が判明", "why": "漫画リールの冒頭、最初の0.5秒で大きく高コントラストな文字を出し、カットも自然に切れるところより0.3秒早めに切れる", "url": "https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026"},
-    {"title": "テロップ配置、1350万本分析で基準判明", "why": "漫画リールの字幕を1〜2語ずつ画面下部15%より上に置き、白文字に濃い輪郭の高コントラストにできる。ファイルの3-2-1バックアップも使える", "url": "https://www.opus.pro/blog/video-editing-tips"}
+    {"title": "動画の間延び、5秒ルールで判定", "why": "漫画リールを通しで見て、カット・ズーム・テロップ・効果音のどれも変化していない5秒間があれば、テキスト表示やコマのズームを1つ足して間延びを防げる", "url": "https://joyspace.ai/pattern-interrupt-reset-attention-span"},
+    {"title": "冒頭3秒の検証、具体的な数値基準が判明", "why": "冒頭1コマを2パターン作ったとき、再生数ではなく冒頭3秒の継続率70%超・50%地点の継続率40%以上を基準に、同条件で48時間投稿して比べられる", "url": "https://www.terramarketgroup.com/blog/short-form-video-retention-hooks-2026-25-openers-and-testable-formulas"},
+    {"title": "短尺動画、冒頭2秒の型と60秒構成が判明", "why": "冒頭セリフを前置きなしの言い切り・引っかかり・見た人の得の3要素に絞り、話を進めない言い回しが全体の1割を超えないかチェックできる", "url": "https://dev.to/kyle_clipspeedai/the-science-of-viral-moments-what-ai-found-after-analyzing-10000-short-form-clips-861"},
+    {"title": "Claude Code、再帰的な削除を安全チェックで遮る変更", "why": "VPSでask ruleにより再帰的な削除を許可していても、安全チェックに引っかかると一旦止まり許可し直す一手間が増えた可能性がある", "url": "https://code.claude.com/docs/en/changelog#v2.1.352"}
   ]
 }

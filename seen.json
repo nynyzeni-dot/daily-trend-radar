@@ -1929,6 +1929,26 @@
       "url": "https://www.opus.pro/blog/video-editing-tips",
       "title": "テロップ配置、1350万本分析で基準判明",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://joyspace.ai/pattern-interrupt-reset-attention-span",
+      "title": "動画の間延び、5秒ルールで判定",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.terramarketgroup.com/blog/short-form-video-retention-hooks-2026-25-openers-and-testable-formulas",
+      "title": "冒頭3秒の検証、具体的な数値基準が判明",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://dev.to/kyle_clipspeedai/the-science-of-viral-moments-what-ai-found-after-analyzing-10000-short-form-clips-861",
+      "title": "短尺動画、冒頭2秒の型と60秒構成が判明",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.352",
+      "title": "Claude Code、再帰的な削除を安全チェックで遮る変更",
+      "date": "2026-12-20"
     }
   ]
 }

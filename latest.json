@@ -1,11 +1,8 @@
 {
-  "date": "2026-12-20",
-  "count": 4,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-20.html",
+  "date": "2026-12-21",
+  "count": 1,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-21.html",
   "items": [
-    {"title": "動画の間延び、5秒ルールで判定", "why": "漫画リールを通しで見て、カット・ズーム・テロップ・効果音のどれも変化していない5秒間があれば、テキスト表示やコマのズームを1つ足して間延びを防げる", "url": "https://joyspace.ai/pattern-interrupt-reset-attention-span"},
-    {"title": "冒頭3秒の検証、具体的な数値基準が判明", "why": "冒頭1コマを2パターン作ったとき、再生数ではなく冒頭3秒の継続率70%超・50%地点の継続率40%以上を基準に、同条件で48時間投稿して比べられる", "url": "https://www.terramarketgroup.com/blog/short-form-video-retention-hooks-2026-25-openers-and-testable-formulas"},
-    {"title": "短尺動画、冒頭2秒の型と60秒構成が判明", "why": "冒頭セリフを前置きなしの言い切り・引っかかり・見た人の得の3要素に絞り、話を進めない言い回しが全体の1割を超えないかチェックできる", "url": "https://dev.to/kyle_clipspeedai/the-science-of-viral-moments-what-ai-found-after-analyzing-10000-short-form-clips-861"},
-    {"title": "Claude Code、再帰的な削除を安全チェックで遮る変更", "why": "VPSでask ruleにより再帰的な削除を許可していても、安全チェックに引っかかると一旦止まり許可し直す一手間が増えた可能性がある", "url": "https://code.claude.com/docs/en/changelog#v2.1.352"}
+    {"title": "Claude Code、スケジュール実行の失敗も通知", "why": "このレーダーや週報をスケジュールタスクで自動実行させている場合、実行開始後に処理が失敗したときにも通知が届くようになった", "url": "https://code.claude.com/docs/en/changelog#v2.1.353"}
   ]
 }

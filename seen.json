@@ -1949,6 +1949,11 @@
       "url": "https://code.claude.com/docs/en/changelog#v2.1.352",
       "title": "Claude Code、再帰的な削除を安全チェックで遮る変更",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.353",
+      "title": "Claude Code、スケジュール実行の失敗も通知",
+      "date": "2026-12-21"
     }
   ]
 }

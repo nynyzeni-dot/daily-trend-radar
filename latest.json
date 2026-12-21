@@ -1,8 +1,10 @@
 {
-  "date": "2026-12-21",
-  "count": 1,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-21.html",
+  "date": "2026-12-22",
+  "count": 3,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-22.html",
   "items": [
-    {"title": "Claude Code、スケジュール実行の失敗も通知", "why": "このレーダーや週報をスケジュールタスクで自動実行させている場合、実行開始後に処理が失敗したときにも通知が届くようになった", "url": "https://code.claude.com/docs/en/changelog#v2.1.353"}
+    {"title": "自分のリール分析、6ステップの型が判明", "why": "過去の自分のリールを普通に見る→音声なしで見る→音声だけ聞く→コマ送りで確認する、の順で見返すと編集の癖がそのまま確認できる", "url": "https://graphed.com/blog/how-to-analyze-tiktok-video-editing-techniques"},
+    {"title": "情報系動画、図解8〜10秒ごとの型が判明", "why": "動画内の図解やコマの切り替えタイミングを8〜10秒間隔にそろえると試せる", "url": "https://www.opus.pro/blog/editing-aesthetics-dominating-short-form-2026"},
+    {"title": "フラッシュカット、1〜3フレームの基準点", "why": "強調したい場面で1〜3フレームの短いカットを連続で挟み、画面内の基準点を同じ位置にそろえると試せる", "url": "https://www.cined.com/jp/?p=427200"}
   ]
 }

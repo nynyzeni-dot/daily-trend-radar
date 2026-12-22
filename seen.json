@@ -1969,6 +1969,21 @@
       "url": "https://www.cined.com/jp/?p=427200",
       "title": "フラッシュカット、1〜3フレームの基準点",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.opus.pro/blog/brainrot-edit-style",
+      "title": "刺激強め編集、5秒に1回ズームの型が判明",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.opus.pro/blog/caption-styles-drive-views",
+      "title": "字幕の文字数とフォント、具体的基準が判明",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog#v2.1.354",
+      "title": "Claude Code、定期実行の打ち切りバグを修正",
+      "date": "2026-12-23"
     }
   ]
 }

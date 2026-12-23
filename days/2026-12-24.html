@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>デイリートレンド調査レポート 第121回｜2026.12.24</title>
+<style>
+  :root {
+    --main: #D4722A;
+    --sub: #C25F18;
+    --accent: #F5C28A;
+    --text-brand: #A85513;
+    --bg: #FDFAF5;
+    --bg-card: #FFFFFF;
+    --bg-card2: #F7F1E8;
+    --border: #E5DACB;
+    --text: #3A3229;
+    --text-dim: #6B6157;
+    --text-faint: #938779;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  img, svg { max-width: 100%; }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px 16px 56px;
+    width: 100%;
+  }
+
+  header {
+    padding: 4px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #1A0F06;
+    background: linear-gradient(135deg, var(--main), var(--sub));
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--text);
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--text-brand); }
+  .period {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  .summary-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sub);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .summary-box .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-brand);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .summary-box p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--text);
+  }
+
+  .toc {
+    font-size: 12px;
+    color: var(--text-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .card.high {
+    border-left: 4px solid var(--main);
+    background: var(--bg-card2);
+  }
+  .card.mid {
+    border-left: 4px solid var(--border);
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .badge.high {
+    background: var(--main);
+    color: #1A0F06;
+  }
+  .badge.mid {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+  }
+  .badge.genre {
+    background: var(--accent);
+    color: #1A0F06;
+    border: none;
+  }
+  .date {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  .card h2 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .block {
+    margin-bottom: 12px;
+  }
+  .block:last-of-type {
+    margin-bottom: 14px;
+  }
+  .block .h {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-brand);
+    margin: 0 0 5px;
+    letter-spacing: 0.03em;
+  }
+  .card.mid .block .h {
+    color: var(--text-brand);
+  }
+  .block p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-dim);
+  }
+
+  .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--text-brand);
+    text-decoration: underline;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .source-link:active,
+  .source-link:hover {
+    color: var(--main);
+  }
+  .source-link .arrow {
+    flex-shrink: 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+  }
+  footer .archive {
+    margin-top: 14px;
+    text-align: left;
+  }
+  footer .archive p {
+    margin: 0 0 6px;
+    color: var(--text-faint);
+  }
+  footer .archive a {
+    color: var(--text-brand);
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 4px;
+  }
+  footer .archive a:hover { color: var(--main); }
+
+  @media (min-width: 480px) {
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">デイリートレンドレーダー ／ 第121回</span>
+    <h1>今日のトレンド調査<br><span class="accent">動画台本の秒数配分、型とテンプレが判明</span></h1>
+    <p class="period">全2件・動画の作り方2件／AIツール0件</p>
+  </header>
+
+  <div class="summary-box">
+    <span class="label">今日の一言まとめ</span>
+    <p>今日はAIツールの新着ニュースが拾えんかったから「作り方」の2本だけに絞ったで。動画の長さ別の秒数配分と、1コマ（1カット）を何秒見せるかの目安、どっちも次の台本作りからそのまま当てはめられる数字や。無理に埋めるより、量より中身を優先したで。</p>
+  </div>
+
+  <!-- 1: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開日不明</span>
+    </div>
+    <h2>動画台本の秒数配分、型とテンプレが判明</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>動画制作ツールNemoVideoのブログ記事（公開日不明）。ショートフォーム動画のスクリプトテンプレートを解説。動画の長さ別にフック・本体・CTAの秒数配分を示し、15〜30秒ならフック2秒・本体10〜20秒・CTA3〜5秒、30〜60秒ならフック3秒・本体40〜50秒・CTA5〜8秒などと具体的に挙げる。商品デモ・チュートリアル・トーキングヘッドの3パターンごとに穴埋め式の文例テンプレも用意（チュートリアルはフック3〜5秒→信頼性の一文5秒→ステップ50〜70秒→CTA5〜8秒）。検証方法として、再編集した動画の割合が30%を超えたらテンプレ導入を勧め、平均視聴維持率60%以上を目標に、10本作った後に時短効果とCTA別の反応を数えるとしている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女が漫画リールの台本を書くとき、動画の長さに合わせてフック・本体・CTAの秒数配分をこの型に当てはめて書ける。チュートリアル型の穴埋めテンプレ（フック3〜5秒→信頼性の一文5秒→ステップ50〜70秒→CTA5〜8秒）をそのまま次の台本作りに使い、10本作った後に平均視聴維持率60%以上を目標に見直すやり方も試せる。</p>
+    </div>
+    <a class="source-link" href="https://www.nemovideo.com/ja-JP/blog/video-script-template" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> nemovideo.com/ja-JP/blog/video-script-template
+    </a>
+  </div>
+
+  <!-- 2: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-10-20</span>
+    </div>
+    <h2>画面切替の間隔、分析4412件で基準判明</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>動画制作AIツールOverseerOSのブログ記事（2026年10月20日公開）。完了した長尺動画33本・シーン4,412件を集計し、画面の切り替え間隔を制作構造として分析（視聴者の反応データではないと明記）。シーン長の中央値は3.62秒で、標準的なナレーション動画では主要ビジュアルを3〜5秒ごとに切り替えるのが目安。用途別には、情報の多い解説は3〜6秒、重要な写真や証拠は6〜10秒以上、読ませるグラフ・図は5〜12秒以上と長めに見せ、冒頭30秒はやや密度を上げて切り替えを速くするとしている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女が漫画リールで1コマを何秒見せるか迷ったとき、情報量の多いコマは3〜6秒、グラフや読ませたい図を使うコマは5〜12秒以上長めに、という秒数をそのまま目安にできる。冒頭30秒は切り替えをやや速くして密度を上げる、同じ長さのコマが連続しすぎていないか見直す、という考え方も次の制作からすぐ試せる。</p>
+    </div>
+    <a class="source-link" href="https://www.overseeros.com/blog/how-often-should-visuals-change-youtube-video" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> overseeros.com/blog/how-often-should-visuals-change-youtube-video
+    </a>
+  </div>
+
+  <footer>
+    デイリートレンドレーダー 第121回<br>
+    2026年12月24日分
+    <div class="archive">
+      <p>過去回一覧</p>
+      <a href="../index.html">最新回へ戻る</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

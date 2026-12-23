@@ -1,10 +1,9 @@
 {
-  "date": "2026-12-23",
-  "count": 3,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-23.html",
+  "date": "2026-12-24",
+  "count": 2,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-24.html",
   "items": [
-    {"title": "刺激強め編集、5秒に1回ズームの型が判明", "why": "強調したい語を5秒に1回ズームし、1〜3フレームの差し込みカットを3〜5秒おきに入れると試せる", "url": "https://www.opus.pro/blog/brainrot-edit-style"},
-    {"title": "字幕の文字数とフォント、具体的基準が判明", "why": "字幕を太字サンセリフ体・高コントラスト・最小24pt・下3分の1配置にそろえ、1秒1〜2語のテンポと強調文の前に0.5秒の間を置くと試せる", "url": "https://www.opus.pro/blog/caption-styles-drive-views"},
-    {"title": "Claude Code、定期実行の打ち切りバグを修正", "why": "毎朝のスケジュール自動実行でバックグラウンド処理が長引いても10分で打ち切られなくなったと分かる", "url": "https://code.claude.com/docs/en/changelog#v2.1.354"}
+    {"title": "動画台本の秒数配分、型とテンプレが判明", "why": "動画の長さに合わせてフック・本体・CTAの秒数配分と穴埋めテンプレをそのまま台本作りに使えると試せる", "url": "https://www.nemovideo.com/ja-JP/blog/video-script-template"},
+    {"title": "画面切替の間隔、分析4412件で基準判明", "why": "情報量の多いコマは3〜6秒、読ませたい図は5〜12秒以上と、コマを見せる秒数の目安をそのまま使えると試せる", "url": "https://www.overseeros.com/blog/how-often-should-visuals-change-youtube-video"}
   ]
 }

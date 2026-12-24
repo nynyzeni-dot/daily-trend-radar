@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>デイリートレンド調査レポート 第122回｜2026.12.25</title>
+<style>
+  :root {
+    --main: #D4722A;
+    --sub: #C25F18;
+    --accent: #F5C28A;
+    --text-brand: #A85513;
+    --bg: #FDFAF5;
+    --bg-card: #FFFFFF;
+    --bg-card2: #F7F1E8;
+    --border: #E5DACB;
+    --text: #3A3229;
+    --text-dim: #6B6157;
+    --text-faint: #938779;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+  img, svg { max-width: 100%; }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 20px 16px 56px;
+    width: 100%;
+  }
+
+  header {
+    padding: 4px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #1A0F06;
+    background: linear-gradient(135deg, var(--main), var(--sub));
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+    color: var(--text);
+    font-weight: 800;
+  }
+  h1 .accent { color: var(--text-brand); }
+  .period {
+    font-size: 13px;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  .summary-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sub);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .summary-box .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-brand);
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .summary-box p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--text);
+  }
+
+  .toc {
+    font-size: 12px;
+    color: var(--text-faint);
+    margin: 0 0 24px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+    box-shadow: 0 1px 3px rgba(58,50,41,.08);
+  }
+  .card.high {
+    border-left: 4px solid var(--main);
+    background: var(--bg-card2);
+  }
+  .card.mid {
+    border-left: 4px solid var(--border);
+  }
+
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .badge.high {
+    background: var(--main);
+    color: #1A0F06;
+  }
+  .badge.mid {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+  }
+  .badge.genre {
+    background: var(--accent);
+    color: #1A0F06;
+    border: none;
+  }
+  .date {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  .card h2 {
+    font-size: 16.5px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .block {
+    margin-bottom: 12px;
+  }
+  .block:last-of-type {
+    margin-bottom: 14px;
+  }
+  .block .h {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-brand);
+    margin: 0 0 5px;
+    letter-spacing: 0.03em;
+  }
+  .card.mid .block .h {
+    color: var(--text-brand);
+  }
+  .block p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-dim);
+  }
+
+  .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--text-brand);
+    text-decoration: underline;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    margin-top: 4px;
+    word-break: break-all;
+  }
+  .source-link:active,
+  .source-link:hover {
+    color: var(--main);
+  }
+  .source-link .arrow {
+    flex-shrink: 0;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+  }
+  footer .archive {
+    margin-top: 14px;
+    text-align: left;
+  }
+  footer .archive p {
+    margin: 0 0 6px;
+    color: var(--text-faint);
+  }
+  footer .archive a {
+    color: var(--text-brand);
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 4px;
+  }
+  footer .archive a:hover { color: var(--main); }
+
+  @media (min-width: 480px) {
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">デイリートレンドレーダー ／ 第122回</span>
+    <h1>今日のトレンド調査<br><span class="accent">キャラ背景なじませ、影と光の3点確認</span></h1>
+    <p class="period">全3件・動画の作り方3件／AIツール0件</p>
+  </header>
+
+  <div class="summary-box">
+    <span class="label">今日の一言まとめ</span>
+    <p>今日はAIツールの新着ニュースは拾えんかったから、漫画のAI画像生成で一貫性を保つ具体的な手口3本に絞ったで。背景になじませる影の付け方、6人登場するコマでの見分け方、年齢違いを描く時のズレ防止、どれもゴリラ漫画の次のコマ作りからそのままチェックリストとして使える内容や。</p>
+  </div>
+
+  <!-- 1: A 高 -->
+  <div class="card high">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge high">重要度：高</span>
+      <span class="date">公開2026-12-08</span>
+    </div>
+    <h2>キャラ背景なじませ、影と光の3点確認</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>AIで漫画のコマ画像などを生成できるサービス「llamagen」のブログ記事（2026年12月8日公開）。オリジナルキャラクター（OC＝自分で考えた画風の固定キャラクターのこと）をシーンの背景に自然に置くための具体的な手口を解説。まずグレーの人型を使って床との接地位置・頭の高さ・体重をかけた足の位置を先に決め、OCに置き換える時もその3点を変えずに差し替える。影は、足元に濃い接触影を付け、窓などの光源の向きに沿ってキャラ本体の影を落とし、接地点から離れるほど影を薄くする。服の明るさ・色味も周囲の光に合わせ、部屋の光で説明がつかない強いリムライトは消す、という具体策を挙げている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女がゴリラ漫画のキャラをコマの背景になじませる時、床との接地位置・頭の高さ・体重をかけた足の3点を先に決めてから差し替え、影は足元に濃い接触影を付けて光源の向きに沿わせ、離れるほど薄くする、という3点確認をそのまま次のコマ作りに使える。</p>
+    </div>
+    <a class="source-link" href="https://llamagen.ai/ja/blogs/oc-scene-integration" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> llamagen.ai/ja/blogs/oc-scene-integration
+    </a>
+  </div>
+
+  <!-- 2: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-12-04</span>
+    </div>
+    <h2>漫画の6人シーン、識別2要素で見分け確保</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>AIで漫画のコマ画像などを生成できるサービス「llamagen」のブログ記事（2026年12月4日公開）。6人のオリジナルキャラクター（OC）が同じコマに登場するシーンを、見分けやすさとアクションの伝わりやすさに絞って検証した実例。まず全員が並ぶ構図を承認してから、「固定位置・見分けやすいキャラ・始まりと終わりが明確な1つのアクション」だけを動かす方式を採用。6人それぞれに画面上の位置と、髪型や服の色など2つの識別要素を割り当てて管理し、カメラ角度を変える時は部屋やキャラ同士の位置関係も書き直す必要があるとしている。遮蔽で顔が隠れる場合はクローズアップで補い、位置の入れ替わりが起きたら承認済みの画像に戻って再試行する、という対処法も挙げている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女のゴリラ漫画に複数キャラが同じコマに登場する時、1人ずつ画面上の位置と髪型・服の色など2つの識別要素を割り当てて管理し、動かすアクションは1つだけに絞る、カメラ角度を変える時は位置関係も書き直す、という手口をそのまま次のコマ作りに使える。顔が隠れる時はクローズアップで補い、位置がずれたら承認済みの画像に戻ってやり直す、という対処もそのまま使える。</p>
+    </div>
+    <a class="source-link" href="https://llamagen.ai/ja/blogs/six-ocs-one-scene" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> llamagen.ai/ja/blogs/six-ocs-one-scene
+    </a>
+  </div>
+
+  <!-- 3: A 中 -->
+  <div class="card mid">
+    <div class="badge-row">
+      <span class="badge genre">A：動画の作り方</span>
+      <span class="badge mid">重要度：中</span>
+      <span class="date">公開2026-12-04</span>
+    </div>
+    <h2>同じキャラの年齢違い、マスター1枚で固定</h2>
+    <div class="block">
+      <p class="h">何があったか</p>
+      <p>AIで漫画のコマ画像などを生成できるサービス「llamagen」のブログ記事（2026年12月4日公開）。同じオリジナルキャラクター（OC）を22歳・35歳・50歳の3段階で描く時に、同一人物に見えなくなるのを防ぐ検証。承認済みの22歳のポートレートを唯一のマスターとして保存し、35歳と50歳はどちらもそのマスターから別々に生成する（35歳の結果を50歳の元にしない）ことで、世代を重ねるごとのズレの蓄積を防ぐ。生成前に、目の形・間隔や顎のシルエット・比率・構図・光といった「維持する要素」と、シワ・頬・髪の質感・白髪といった「年齢で変える要素」を表に分けて整理し、傷やほくろは左右どちらの体の側かを明記しておく、という手口を紹介している。年齢ラベルを隠して並べ、同一人物に見えるか・隣り合う年齢の差が十分かを確認する検証方法も挙げている。</p>
+    </div>
+    <div class="block">
+      <p class="h">明日から試せること</p>
+      <p>彼女がゴリラキャラの年齢違いを描きたくなった時、承認済みの1枚をマスターとして保存し、そこから各年齢を別々に生成する（前の年齢の結果を次の元にしない）ことで同一人物に見えなくなるのを防げる。目の形・間隔や顎のシルエットなど「維持する要素」と、シワや髪の質感など「年齢で変える要素」を先に表で整理しておく、という手口もそのまま次の制作に使える。</p>
+    </div>
+    <a class="source-link" href="https://llamagen.ai/ja/blogs/same-oc-different-ages" target="_blank" rel="noopener">
+      <span class="arrow">&#8599;</span> llamagen.ai/ja/blogs/same-oc-different-ages
+    </a>
+  </div>
+
+  <footer>
+    デイリートレンドレーダー 第122回<br>
+    2026年12月25日分
+    <div class="archive">
+      <p>過去回一覧</p>
+      <a href="../index.html">最新回へ戻る</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

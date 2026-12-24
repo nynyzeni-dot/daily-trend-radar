@@ -1,9 +1,10 @@
 {
-  "date": "2026-12-24",
-  "count": 2,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-24.html",
+  "date": "2026-12-25",
+  "count": 3,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-25.html",
   "items": [
-    {"title": "動画台本の秒数配分、型とテンプレが判明", "why": "動画の長さに合わせてフック・本体・CTAの秒数配分と穴埋めテンプレをそのまま台本作りに使えると試せる", "url": "https://www.nemovideo.com/ja-JP/blog/video-script-template"},
-    {"title": "画面切替の間隔、分析4412件で基準判明", "why": "情報量の多いコマは3〜6秒、読ませたい図は5〜12秒以上と、コマを見せる秒数の目安をそのまま使えると試せる", "url": "https://www.overseeros.com/blog/how-often-should-visuals-change-youtube-video"}
+    {"title": "キャラ背景なじませ、影と光の3点確認", "why": "キャラを背景になじませる時、接地位置・頭の高さ・足の3点を先に決めてから差し替え、影は光源の向きに沿わせて付けると試せる", "url": "https://llamagen.ai/ja/blogs/oc-scene-integration"},
+    {"title": "漫画の6人シーン、識別2要素で見分け確保", "why": "複数キャラが同じコマに登場する時、1人ずつ位置と2つの識別要素を割り当てて管理し、動かすアクションは1つに絞ると試せる", "url": "https://llamagen.ai/ja/blogs/six-ocs-one-scene"},
+    {"title": "同じキャラの年齢違い、マスター1枚で固定", "why": "キャラの年齢違いを描く時、承認済みの1枚をマスターにして各年齢を別々に生成すると同一人物に見えなくなるのを防げると試せる", "url": "https://llamagen.ai/ja/blogs/same-oc-different-ages"}
   ]
 }

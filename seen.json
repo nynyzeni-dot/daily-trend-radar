@@ -1994,6 +1994,21 @@
       "url": "https://www.overseeros.com/blog/how-often-should-visuals-change-youtube-video",
       "title": "画面切替の間隔、分析4412件で基準判明",
       "date": "2026-12-24"
+    },
+    {
+      "url": "https://llamagen.ai/ja/blogs/oc-scene-integration",
+      "title": "キャラ背景なじませ、影と光の3点確認",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://llamagen.ai/ja/blogs/six-ocs-one-scene",
+      "title": "漫画の6人シーン、識別2要素で見分け確保",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://llamagen.ai/ja/blogs/same-oc-different-ages",
+      "title": "同じキャラの年齢違い、マスター1枚で固定",
+      "date": "2026-12-25"
     }
   ]
 }

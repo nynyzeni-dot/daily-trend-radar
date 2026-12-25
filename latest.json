@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-25",
-  "count": 3,
-  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-25.html",
+  "date": "2026-12-26",
+  "count": 4,
+  "url": "https://nynyzeni-dot.github.io/daily-trend-radar/days/2026-12-26.html",
   "items": [
-    {"title": "キャラ背景なじませ、影と光の3点確認", "why": "キャラを背景になじませる時、接地位置・頭の高さ・足の3点を先に決めてから差し替え、影は光源の向きに沿わせて付けると試せる", "url": "https://llamagen.ai/ja/blogs/oc-scene-integration"},
-    {"title": "漫画の6人シーン、識別2要素で見分け確保", "why": "複数キャラが同じコマに登場する時、1人ずつ位置と2つの識別要素を割り当てて管理し、動かすアクションは1つに絞ると試せる", "url": "https://llamagen.ai/ja/blogs/six-ocs-one-scene"},
-    {"title": "同じキャラの年齢違い、マスター1枚で固定", "why": "キャラの年齢違いを描く時、承認済みの1枚をマスターにして各年齢を別々に生成すると同一人物に見えなくなるのを防げると試せる", "url": "https://llamagen.ai/ja/blogs/same-oc-different-ages"}
+    {"title": "パンチインは1分2〜3回、拡大5〜10%が目安", "why": "パンチインは1分2〜3回・拡大5〜10%に抑えると試せる", "url": "https://cut.pro/ja/blog/short-video-editing-rhythm-2026"},
+    {"title": "Claude Code、既定モデルが5.6に更新", "why": "日報を動かすモデルがOpus/Sonnet5.6に切替、戻すなら/modelで指定", "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"},
+    {"title": "冒頭フック、テキストは3〜7語に絞る", "why": "冒頭のテキストフックを3〜7語・1アイデアに絞ると試せる", "url": "https://vidiq.com/blog/post/viral-video-hooks-youtube-shorts/"},
+    {"title": "字幕は2〜3語ずつ、タグは3〜5個が目安", "why": "字幕は2〜3語ずつ、タグは3〜5個に絞ると試せる", "url": "https://www.nemovideo.com/ja-JP/blog/social-media-video/how-to-go-viral-on-tiktok"}
   ]
 }
